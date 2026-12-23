@@ -1,0 +1,2058 @@
+{
+  "version": "5.8.0",
+  "source": "snowtraces/poetry-source",
+  "new_poems_count": 205,
+  "note": "本轮新增诗歌的主题 tags 均保留为空数组，避免未经逐首语义确认的主题误标。朝代、体裁、字数由记录字段提供；乐器/节日/神话/夜晚/春节等正文模式标签按明确词组进行机器匹配，并仅在候选数达到 20–50 首时参与每日出题。结构检查不等于古籍校勘。",
+  "poems": [
+    {
+      "id": "sn_a137a03b0a35735f1086",
+      "title": "山舍寓止",
+      "author": "李觏",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_c31d7be2cd0d9a0afbd2",
+      "title": "东岩精舍",
+      "author": "李觏",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_b7ac00e9034526551da9",
+      "title": "闲夜",
+      "author": "李觏",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_3776438491f031ecbf15",
+      "title": "自咏",
+      "author": "李觏",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_621e25d993d490b63056",
+      "title": "夏意",
+      "author": "苏舜钦",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "七言",
+      "form": "绝句"
+    },
+    {
+      "id": "sn_fc5c91528034100fdc19",
+      "title": "兴庆池",
+      "author": "苏舜钦",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_e41ca365933317155735",
+      "title": "和石曼卿明河咏",
+      "author": "苏舜钦",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_e1db44e00c326ba9ba87",
+      "title": "静胜堂夏日呈王尉",
+      "author": "苏舜钦",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_cea3bacd80b5568df58f",
+      "title": "雪晴小步留饮村舍",
+      "author": "周密",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_23fc4817c230b166f7b4",
+      "title": "吴中与友人别",
+      "author": "周密",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_ccd374613fa1ad8915d7",
+      "title": "梨山泽民庙",
+      "author": "周密",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_6169e0a19245266d9b94",
+      "title": "香林",
+      "author": "周密",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_54cd8ed6ec82de5dacb1",
+      "title": "中和后一日吴门阻雪距春分才三日",
+      "author": "曹彦约",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_4e15006b6838a034e50e",
+      "title": "再赋红梅四十字",
+      "author": "曹彦约",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_4cab90642f4920fdc8d3",
+      "title": "同景辅登楼约集少陵句",
+      "author": "曹彦约",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_7a1260f579c15e6eede3",
+      "title": "陈元叟清轩",
+      "author": "郑侠",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_21e84a34cc62e316a796",
+      "title": "季冬桃花",
+      "author": "郑侠",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_8bdb23492acf49fa8f86",
+      "title": "次韵严巨孟",
+      "author": "郑侠",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_8b76599a2eb24dce48b4",
+      "title": "立春偶成",
+      "author": "张栻",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "七言",
+      "form": "绝句"
+    },
+    {
+      "id": "sn_2606119d602d9ed1ce2f",
+      "title": "和杨教授",
+      "author": "张栻",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_b878a2ff2f8c6295e466",
+      "title": "送少隐兄赴兴元幕",
+      "author": "张栻",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_e8edbe1ec56d150c13da",
+      "title": "以青毡与志道",
+      "author": "真德秀",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_0ceca493f2caa31e7a26",
+      "title": "送曹晋伯令尹之官",
+      "author": "真德秀",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_f85492ff22035c58c908",
+      "title": "游上天竺",
+      "author": "真德秀",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_784adcf18279e296301c",
+      "title": "雨晴渡关二首其一",
+      "author": "宗泽",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_d91b8ee3661f53e99171",
+      "title": "又赋一律",
+      "author": "宗泽",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_9904b017f5367292a287",
+      "title": "代寿忠王",
+      "author": "王柏",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_1a289b16203c79ee10a8",
+      "title": "题屏岩诗卷",
+      "author": "王柏",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_5ba4fa618331b105db93",
+      "title": "雨后",
+      "author": "裘万顷",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_ce31cf4407df12905551",
+      "title": "凉风",
+      "author": "裘万顷",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_48fc95160c6ca286204e",
+      "title": "题铁坑",
+      "author": "胡铨",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_7c4410b4510fec09030d",
+      "title": "登南恩望海台",
+      "author": "胡铨",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_a6d9c8fefa9c24384dd8",
+      "title": "早梅",
+      "author": "胡铨",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_2abeb86fe1f2c59d400a",
+      "title": "南剑道中",
+      "author": "韩元吉",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_9142113e8df41253e719",
+      "title": "步月",
+      "author": "韩元吉",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_cf2cd3a81e1acc799783",
+      "title": "端午日张园分题",
+      "author": "韩元吉",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_9a4a4a834cb9314e1541",
+      "title": "别客",
+      "author": "严羽",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_45b145abbaad7837f6ba",
+      "title": "出塞行",
+      "author": "严羽",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_21ace1bd0bac91de665f",
+      "title": "关山月",
+      "author": "严羽",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_e3ace6caa40d79f3668a",
+      "title": "汴中书事三首其一",
+      "author": "汪藻",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_e183d410828825e22184",
+      "title": "汴中书事三首其二",
+      "author": "汪藻",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_a27ab01c46f9d6f590c7",
+      "title": "汴中书事三首其三",
+      "author": "汪藻",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_d5869afa24e5b3549446",
+      "title": "庭草",
+      "author": "杨冠卿",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_2b434847236631df7075",
+      "title": "宿前岗铺",
+      "author": "杨冠卿",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_d61705497b0001aabc90",
+      "title": "暮雨",
+      "author": "杨冠卿",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_28fda1cfd5b475ff2496",
+      "title": "中秋月",
+      "author": "晏殊",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "七言",
+      "form": "绝句"
+    },
+    {
+      "id": "sn_5e00fec06994c2c39201",
+      "title": "送董信州",
+      "author": "晏殊",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_845f5ebaa540d0a38809",
+      "title": "己酉岁避寇至龙潭院作五首其一",
+      "author": "洪炎",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_f2b06fae897436ab0031",
+      "title": "己酉岁避寇至龙潭院作五首其二",
+      "author": "洪炎",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_34e3fa960826bbedd7be",
+      "title": "己酉岁避寇至龙潭院作五首其三",
+      "author": "洪炎",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_05653f937afefe866e4b",
+      "title": "常父寄蕈",
+      "author": "孔平仲",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_984e29ed4f8b070d8a6f",
+      "title": "初食鲚鱼蒌蒿",
+      "author": "孔平仲",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_544afa518d71ca73b8a4",
+      "title": "题夏大初丈高居",
+      "author": "孔平仲",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_15242f3d2e822c5f8a5e",
+      "title": "寒食",
+      "author": "赵鼎",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "七言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_1c150cfdd978b5e5d935",
+      "title": "车驾还汴",
+      "author": "赵鼎",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_feec3a0737ad74891c56",
+      "title": "将归先寄诸幼",
+      "author": "赵鼎",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_481d5b7b555b1dcd940d",
+      "title": "菊秋晓枕偶成",
+      "author": "卫宗武",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "七言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_1b259c80fe2353a8f1ae",
+      "title": "菊秋呈南塘",
+      "author": "卫宗武",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "七言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_9090614d6d5c3d0f5908",
+      "title": "赴野渡招赏桂",
+      "author": "卫宗武",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "七言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_cd81ffcd2adb8cdb3c1e",
+      "title": "寒日前二日直宿省中",
+      "author": "赵鼎臣",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_356fe33e39f84fc704eb",
+      "title": "雨中直宿",
+      "author": "赵鼎臣",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_6ee071653a3d77094f67",
+      "title": "寄龙湖庄",
+      "author": "丘葵",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_d4531a2752704e1b9afd",
+      "title": "初六日过江古愚兄送至渡口",
+      "author": "丘葵",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_eb4d880d04ede49ccae8",
+      "title": "入忠轩书院咏兰",
+      "author": "丘葵",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_844eb51a623f75ab4939",
+      "title": "治平乙巳暮春同游山巅至大林寺",
+      "author": "周敦颐",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_170b34a4116153c51587",
+      "title": "晓行梧桐岭",
+      "author": "李曾伯",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_03ff9bb566defdd9f116",
+      "title": "轿中假寐",
+      "author": "李曾伯",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_6c2a703a5aaa52d12550",
+      "title": "春日登楼怀归",
+      "author": "寇准",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_47b3f72204e40adbd8ce",
+      "title": "应制赏花",
+      "author": "寇准",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_7ec1642308ce908ee670",
+      "title": "访范师山房",
+      "author": "李石",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_5feb634a69c1fc5e7460",
+      "title": "送客",
+      "author": "李石",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_1b72149e70226fc7b0ff",
+      "title": "三月施州进金色小龟",
+      "author": "夏竦",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_075a920bfa8eeaecd24e",
+      "title": "明州进芝草并图",
+      "author": "夏竦",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_016d4efdd0025da3ce72",
+      "title": "雨后闲坐偶成",
+      "author": "郑清之",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_7721a897e42b73b0ee67",
+      "title": "食蛤戏成",
+      "author": "郑清之",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_0ea132064bbc0290b264",
+      "title": "鲁山山行",
+      "author": "梅尧臣",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_c32520505cbf10204011",
+      "title": "上巳日午桥石濑中得双鳜鱼",
+      "author": "梅尧臣",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_fa63801ac4c857d26f1a",
+      "title": "寒食前一日陪希深远游大字院",
+      "author": "梅尧臣",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_b24fec0e815825dca26c",
+      "title": "舟中遇雪",
+      "author": "梅尧臣",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_2f34c065f86c8d2c153a",
+      "title": "夜渔",
+      "author": "梅尧臣",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_358b257a66f9f05c14b7",
+      "title": "寒菜",
+      "author": "梅尧臣",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_903532e345852db55aa5",
+      "title": "送裴节推归京",
+      "author": "梅尧臣",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_2a6f9fea2bbfa9564c7e",
+      "title": "十月菊上蜂",
+      "author": "梅尧臣",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_f1edcbcf28567a9211f9",
+      "title": "送崔秀才",
+      "author": "梅尧臣",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_11848f984d55ed92e199",
+      "title": "次韵酬用之见和",
+      "author": "舒岳祥",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_89f96e82c13f800872a9",
+      "title": "十二月十三日晒药有感",
+      "author": "舒岳祥",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_ffb70c6bd9af57738601",
+      "title": "咏豆蔻花",
+      "author": "舒岳祥",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_0a7d1c380a8f05f54839",
+      "title": "晚晴",
+      "author": "谢逸",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_2c7c7cfe14e4d8ad4a86",
+      "title": "寄李彬",
+      "author": "谢逸",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_d5e0496c2ac6dcd8e991",
+      "title": "客至",
+      "author": "谢逸",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_a1249de9f09073353693",
+      "title": "秋日书怀",
+      "author": "谢逸",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_6e6205d89a95e10110e9",
+      "title": "师川赋梅花",
+      "author": "洪朋",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_9631d14aad1fc93a9591",
+      "title": "大母生日",
+      "author": "洪朋",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_d105c22148cec76b8ea9",
+      "title": "示鸿父",
+      "author": "洪朋",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_130f796c076f5946fbc2",
+      "title": "次韵子由题斗野亭",
+      "author": "秦观",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_3356172bf7be849db073",
+      "title": "辇下春晴",
+      "author": "秦观",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_b0678011df949cbf2cce",
+      "title": "睡起",
+      "author": "秦观",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_ac2ec873c5c656c4fb8c",
+      "title": "次韵莘老初至汤泉",
+      "author": "秦观",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_9ae7ec4267a677e69255",
+      "title": "再赋流觞亭",
+      "author": "秦观",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "七言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_09bb266ce3571821a5b2",
+      "title": "燕觞亭",
+      "author": "秦观",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "七言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_b409e77e11f804d66f6f",
+      "title": "会蓬莱阁",
+      "author": "秦观",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "七言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_181bce19b8aa00092d47",
+      "title": "次韵侍祠南郊",
+      "author": "秦观",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "七言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_13126dd6dc1641011dd1",
+      "title": "过吴江",
+      "author": "方岳",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "七言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_be48aac8c167eb2cc8b5",
+      "title": "种桂",
+      "author": "方岳",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "七言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_854d1bd59e90f5854e82",
+      "title": "次韵郑省仓",
+      "author": "方岳",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "七言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_4d2dc0733934873b5634",
+      "title": "次韵叔父所居六首其一",
+      "author": "苏过",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_8c7ac906ca0dcd475407",
+      "title": "次韵叔父所居六首其二",
+      "author": "苏过",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_fb2c9c57e897ebb3d157",
+      "title": "春日杂兴五首其一",
+      "author": "陈棣",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_824c9cd5d1207b31972a",
+      "title": "春日杂兴五首其二",
+      "author": "陈棣",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_5a815cb1c3b13c37711a",
+      "title": "春日杂兴五首其三",
+      "author": "陈棣",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_ff7a80728bbd53d4a8bd",
+      "title": "仰和令制腊中三白",
+      "author": "姜特立",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_c19813af834f36596c08",
+      "title": "岁暮直舍感怀",
+      "author": "姜特立",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_a850d50c788f5bd86ec8",
+      "title": "渡淮喜而有作",
+      "author": "姜特立",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_12f01d53e33d42cce6f7",
+      "title": "承天观",
+      "author": "沈括",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_514b02b4c6057cc4fc41",
+      "title": "钓台",
+      "author": "沈括",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_aa26d47944266dcc95a7",
+      "title": "送颜廷藻归三衢",
+      "author": "张孝祥",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_7a84e2ec6c2b3a62fdd4",
+      "title": "送郭遐龄",
+      "author": "张孝祥",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_45e203a52556a754b06b",
+      "title": "方竹杖和功远",
+      "author": "李廌",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_b8a202baa36fdff6049e",
+      "title": "同张公硕梅耕道访董畸老郊居",
+      "author": "李廌",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_6c1954e498f6873ba6d0",
+      "title": "赠萧光祖",
+      "author": "周孚",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_2579df1bda1725e5b796",
+      "title": "哭畋",
+      "author": "周孚",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_536e97d67368bb65f1b7",
+      "title": "岁晚",
+      "author": "萧立之",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_fee5bb4619862cf007b2",
+      "title": "江上有怀",
+      "author": "萧立之",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_3b14933e635ed7708d54",
+      "title": "过鹅湖怀师川",
+      "author": "李彭",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "七言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_1eb71e9da64f31744ea8",
+      "title": "春日怀秦髯",
+      "author": "李彭",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "七言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_5f00b69cd06c19af4256",
+      "title": "咏梅其四",
+      "author": "陈亮",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_ab26de6a606136e9c665",
+      "title": "偶成",
+      "author": "叶茵",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_79d4910d10928b667894",
+      "title": "爱闲亭",
+      "author": "叶茵",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_5eb7b2a1bee90b1b351a",
+      "title": "江湖伟观",
+      "author": "叶茵",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_3cb5a33492d917aafaa2",
+      "title": "出郊",
+      "author": "毕仲游",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_3a425d60c82623502e29",
+      "title": "索马",
+      "author": "毕仲游",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_24c9b9799e1078d42f25",
+      "title": "信阳道中避暑",
+      "author": "毕仲游",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_8b7eb5282ec753d2f362",
+      "title": "别袁州司户司马行",
+      "author": "彭龟年",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_900340895c694abbf2e6",
+      "title": "送牛守赴藤州二首",
+      "author": "彭龟年",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_ef4769f69f7ea56806a9",
+      "title": "元夕有感",
+      "author": "朱弁",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_953381bcb0366bd58026",
+      "title": "夜雨枕上",
+      "author": "朱弁",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_c04046336df9312b877c",
+      "title": "卧龙雪",
+      "author": "沈辽",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_11a2d125d337924fab7d",
+      "title": "留题荣师妙胜斋",
+      "author": "沈辽",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_9e0817e095367c468f2b",
+      "title": "送黄炳",
+      "author": "严粲",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_aef5e86997c314ce4fed",
+      "title": "望彭蠡",
+      "author": "严粲",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_7d61a0d262f81c116d00",
+      "title": "束担",
+      "author": "罗与之",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_1a85fd1e24b58c7d55f8",
+      "title": "旅思",
+      "author": "罗与之",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_f373e6490ef108c1f9f0",
+      "title": "一室",
+      "author": "张载",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_fdeec73029ad252a8077",
+      "title": "早春次韵",
+      "author": "李正民",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_f97e1bbe6821397e99c9",
+      "title": "章贡解舟雨作江涨",
+      "author": "曾丰",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_ccbb64d0ee1b3441297e",
+      "title": "自豫章还赣至万安始得风",
+      "author": "曾丰",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_921bd03bc2d373830f63",
+      "title": "题双清堂",
+      "author": "范浚",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_411caa3fdbf762645b6b",
+      "title": "陶潜咏",
+      "author": "范浚",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_1a1e3c6366a8c0e3935d",
+      "title": "晨雨",
+      "author": "郑樵",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_876fb12a1ae08d199740",
+      "title": "夜雨",
+      "author": "郑樵",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_73e2cde5e7f5268a2d44",
+      "title": "发绍兴",
+      "author": "刘宰",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_47285274f74d4a23d5cc",
+      "title": "赤壁怀古",
+      "author": "苏辙",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "七言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_76de304885fac815b7c0",
+      "title": "山胡",
+      "author": "苏辙",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_d698b0d2db66780510e5",
+      "title": "白鹇",
+      "author": "苏辙",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_33676c08a6f175d8f251",
+      "title": "滕王阁",
+      "author": "徐俯",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_7dda675ebe2decf7cefe",
+      "title": "早春",
+      "author": "胡宿",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_27dad7f3342baff32d45",
+      "title": "津桥晚望",
+      "author": "胡宿",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_d5735a2b5d370c780214",
+      "title": "井桐",
+      "author": "胡宿",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_5ca04fbdd4dc8fea367a",
+      "title": "时雨三首其一",
+      "author": "张侃",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_25191ac15d7a2999f310",
+      "title": "时雨三首其二",
+      "author": "张侃",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_f7e29ed79ab25eb694d3",
+      "title": "秋郊晓兴",
+      "author": "王庭圭",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_fb698aec6c9925add5bf",
+      "title": "送谢梦叟昆仲之湘江",
+      "author": "王庭圭",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_ba5d235b6f5ea2afde77",
+      "title": "秋夜",
+      "author": "王庭圭",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_d94a824cbebba9ec533d",
+      "title": "村行",
+      "author": "王禹偁",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "七言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_d173b9bc131ae0fba974",
+      "title": "成武县作",
+      "author": "王禹偁",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_d3741975dc5add30cac9",
+      "title": "寄宁陵陈长官",
+      "author": "王禹偁",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_979f64fb2ba16c5867d5",
+      "title": "泰兴道中",
+      "author": "韩驹",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_05f41848eadefa53ac85",
+      "title": "题王充道清芬亭亭前瑞香花数百本",
+      "author": "韩驹",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_b0753f8855e7eaf81ec1",
+      "title": "信眼",
+      "author": "吕南公",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_08533da370e6350ab28e",
+      "title": "急雨",
+      "author": "吕南公",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_aba5252fd57c983c5b3d",
+      "title": "和仲蒙夜坐",
+      "author": "文同",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "七言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_5dd1ad89aeff73fe6b81",
+      "title": "刘生",
+      "author": "文同",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_66211f3ba31ec2623e0c",
+      "title": "紫骝马",
+      "author": "文同",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_9a333209e7da435d845b",
+      "title": "隐居",
+      "author": "谢薖",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_21f963e926a732a3d954",
+      "title": "秋暑",
+      "author": "谢薖",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_f701d9c303d69adc3f65",
+      "title": "塞下曲其一",
+      "author": "文彦博",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_9545588b23a94c02124b",
+      "title": "塞下曲其二",
+      "author": "文彦博",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_44f66b6ffe49ebb22c14",
+      "title": "关山月",
+      "author": "文彦博",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_1956a986f8f86290644e",
+      "title": "西亭",
+      "author": "李处权",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_f7a45376286d0f1335e5",
+      "title": "简彦冲兄弟",
+      "author": "李处权",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_51d3216e5f91559c64a7",
+      "title": "道中观荷花",
+      "author": "孔武仲",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_4ae0171ff57219e11447",
+      "title": "竹径桃花",
+      "author": "孔武仲",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_faceec37fb202b211b1d",
+      "title": "寄人",
+      "author": "刘跂",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_ba3c7c1729abc60c3a72",
+      "title": "送成都漕",
+      "author": "刘跂",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_4ac3623a93c25c705c3b",
+      "title": "寄周居安",
+      "author": "欧阳澈",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "七言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_df6a657b048c45f639e3",
+      "title": "秋试下即事有感寄国镇",
+      "author": "欧阳澈",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "七言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_12808a94173de2d31bdd",
+      "title": "吴门别曾宏父",
+      "author": "沈与求",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "七言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_129539ee05c7537f8184",
+      "title": "金山",
+      "author": "赵汝燧",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_a13f97dcf0b98aa3540a",
+      "title": "秋夕",
+      "author": "赵汝燧",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sn_bfe79acc3d267451867f",
+      "title": "观化堂编校旧书",
+      "author": "叶梦得",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sel_87832f6723f3d50c43fe",
+      "title": "蝉",
+      "author": "李商隐",
+      "dynasty": "唐",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sel_d9f24ba51d0f87a536d6",
+      "title": "雨",
+      "author": "张蠙",
+      "dynasty": "唐",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sel_78ff2ede9fb23bf51f75",
+      "title": "春江夕泛二首其一",
+      "author": "薛季宣",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sel_e631a6207a2995e62642",
+      "title": "元夕",
+      "author": "薛季宣",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sel_739f787337ebfe334e60",
+      "title": "有怀大兄正字",
+      "author": "洪迈",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sel_6eaab54a7570b199f295",
+      "title": "晚晴",
+      "author": "郑獬",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sel_f6bb52a54dc74b9eff91",
+      "title": "西斋秋暑",
+      "author": "蔡襄",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sel_245bc076c1d47cc52852",
+      "title": "赠希声居士",
+      "author": "洪咨夔",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sel_d9b298bf9dccff5ad5cc",
+      "title": "寒食日泛舟",
+      "author": "范纯仁",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sel_381a6a392aa195b91c0f",
+      "title": "春怀示邻里",
+      "author": "陈师道",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "七言",
+      "form": "律诗"
+    },
+    {
+      "id": "sel_8905afcf1da9be5af635",
+      "title": "中秋月二首",
+      "author": "韩琦",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sel_e28683e5fee2139f8747",
+      "title": "春日即事二首",
+      "author": "项安世",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sel_0d7ed8985802f9d80ad0",
+      "title": "蜀葵",
+      "author": "韩琦",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "五言",
+      "form": "律诗"
+    },
+    {
+      "id": "sel_752e27a8d6d4084c2797",
+      "title": "闻锻",
+      "author": "范纯仁",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "七言",
+      "form": "律诗"
+    },
+    {
+      "id": "sel_9de57b9fc05f4a62c843",
+      "title": "汴河夜行",
+      "author": "郑獬",
+      "dynasty": "宋",
+      "theme_tags": [],
+      "source": "snowtraces/poetry-source",
+      "meter": "七言",
+      "form": "律诗"
+    }
+  ]
+}

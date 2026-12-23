@@ -1,0 +1,437 @@
+{
+  "version": 13,
+  "min_answerable_poems": 20,
+  "max_answerable_poems": 50,
+  "description": "只统计 genre=诗 的作品。eligible=true 表示该标签候选数在最低20首与最高50首之间；组合标签会在运行时另行计算交集。明确文字特征按正文原文匹配。",
+  "total_works": 1051,
+  "total_poems": 808,
+  "eligible_tag_count": 21,
+  "counts": [
+    {
+      "id": "number_any",
+      "label": "包含数字",
+      "count": 431,
+      "eligible": false
+    },
+    {
+      "id": "pattern_color",
+      "label": "包含颜色",
+      "count": 428,
+      "eligible": false
+    },
+    {
+      "id": "dyn_34",
+      "label": "唐朝",
+      "count": 394,
+      "eligible": false
+    },
+    {
+      "id": "dyn_35",
+      "label": "宋朝",
+      "count": 388,
+      "eligible": false
+    },
+    {
+      "id": "pattern_animal",
+      "label": "包含动物",
+      "count": 331,
+      "eligible": false
+    },
+    {
+      "id": "theme_4",
+      "label": "山水",
+      "count": 299,
+      "eligible": false
+    },
+    {
+      "id": "char_风",
+      "label": "含「风」字",
+      "count": 271,
+      "eligible": false
+    },
+    {
+      "id": "char_山",
+      "label": "含「山」字",
+      "count": 249,
+      "eligible": false
+    },
+    {
+      "id": "meta_lushi",
+      "label": "律诗",
+      "count": 228,
+      "eligible": false
+    },
+    {
+      "id": "meta_29",
+      "label": "绝句",
+      "count": 228,
+      "eligible": false
+    },
+    {
+      "id": "meta_27",
+      "label": "五言",
+      "count": 226,
+      "eligible": false
+    },
+    {
+      "id": "char_云",
+      "label": "含「云」字",
+      "count": 221,
+      "eligible": false
+    },
+    {
+      "id": "char_月",
+      "label": "含「月」字",
+      "count": 201,
+      "eligible": false
+    },
+    {
+      "id": "char_花",
+      "label": "含「花」字",
+      "count": 193,
+      "eligible": false
+    },
+    {
+      "id": "theme_20",
+      "label": "花草",
+      "count": 183,
+      "eligible": false
+    },
+    {
+      "id": "char_春",
+      "label": "含「春」字",
+      "count": 179,
+      "eligible": false
+    },
+    {
+      "id": "pattern_question",
+      "label": "问句",
+      "count": 172,
+      "eligible": false
+    },
+    {
+      "id": "char_水",
+      "label": "含「水」字",
+      "count": 169,
+      "eligible": false
+    },
+    {
+      "id": "theme_19",
+      "label": "秋天",
+      "count": 137,
+      "eligible": false
+    },
+    {
+      "id": "char_秋",
+      "label": "含「秋」字",
+      "count": 135,
+      "eligible": false
+    },
+    {
+      "id": "theme_11",
+      "label": "春天",
+      "count": 125,
+      "eligible": false
+    },
+    {
+      "id": "char_江",
+      "label": "含「江」字",
+      "count": 115,
+      "eligible": false
+    },
+    {
+      "id": "char_雨",
+      "label": "含「雨」字",
+      "count": 115,
+      "eligible": false
+    },
+    {
+      "id": "theme_9",
+      "label": "思念",
+      "count": 108,
+      "eligible": false
+    },
+    {
+      "id": "meta_28",
+      "label": "七言",
+      "count": 104,
+      "eligible": false
+    },
+    {
+      "id": "theme_12",
+      "label": "月亮",
+      "count": 101,
+      "eligible": false
+    },
+    {
+      "id": "theme_6",
+      "label": "忧愁",
+      "count": 80,
+      "eligible": false
+    },
+    {
+      "id": "char_酒",
+      "label": "含「酒」字",
+      "count": 76,
+      "eligible": false
+    },
+    {
+      "id": "theme_0",
+      "label": "冬天",
+      "count": 68,
+      "eligible": false
+    },
+    {
+      "id": "char_马",
+      "label": "含「马」字",
+      "count": 67,
+      "eligible": false
+    },
+    {
+      "id": "theme_17",
+      "label": "田园",
+      "count": 64,
+      "eligible": false
+    },
+    {
+      "id": "char_雪",
+      "label": "含「雪」字",
+      "count": 63,
+      "eligible": false
+    },
+    {
+      "id": "theme_23",
+      "label": "雨",
+      "count": 58,
+      "eligible": false
+    },
+    {
+      "id": "char_梦",
+      "label": "含「梦」字",
+      "count": 56,
+      "eligible": false
+    },
+    {
+      "id": "theme_10",
+      "label": "战争",
+      "count": 56,
+      "eligible": false
+    },
+    {
+      "id": "theme_21",
+      "label": "边塞",
+      "count": 56,
+      "eligible": false
+    },
+    {
+      "id": "char_松",
+      "label": "含「松」字",
+      "count": 55,
+      "eligible": false
+    },
+    {
+      "id": "theme_22",
+      "label": "送别",
+      "count": 55,
+      "eligible": false
+    },
+    {
+      "id": "theme_1",
+      "label": "友情",
+      "count": 50,
+      "eligible": true
+    },
+    {
+      "id": "char_柳",
+      "label": "含「柳」字",
+      "count": 50,
+      "eligible": true
+    },
+    {
+      "id": "theme_8",
+      "label": "思乡",
+      "count": 50,
+      "eligible": true
+    },
+    {
+      "id": "theme_16",
+      "label": "生活",
+      "count": 49,
+      "eligible": true
+    },
+    {
+      "id": "theme_2",
+      "label": "夏天",
+      "count": 43,
+      "eligible": true
+    },
+    {
+      "id": "theme_snow",
+      "label": "雪",
+      "count": 43,
+      "eligible": true
+    },
+    {
+      "id": "theme_18",
+      "label": "离别",
+      "count": 42,
+      "eligible": true
+    },
+    {
+      "id": "theme_3",
+      "label": "孤独",
+      "count": 41,
+      "eligible": true
+    },
+    {
+      "id": "char_鸟",
+      "label": "含「鸟」字",
+      "count": 39,
+      "eligible": true
+    },
+    {
+      "id": "theme_7",
+      "label": "怀古",
+      "count": 39,
+      "eligible": true
+    },
+    {
+      "id": "theme_14",
+      "label": "爱国",
+      "count": 38,
+      "eligible": true
+    },
+    {
+      "id": "theme_5",
+      "label": "志向",
+      "count": 36,
+      "eligible": true
+    },
+    {
+      "id": "pattern_night",
+      "label": "夜晚",
+      "count": 35,
+      "eligible": true
+    },
+    {
+      "id": "char_雁",
+      "label": "含「雁」字",
+      "count": 34,
+      "eligible": true
+    },
+    {
+      "id": "theme_15",
+      "label": "爱情",
+      "count": 34,
+      "eligible": true
+    },
+    {
+      "id": "char_竹",
+      "label": "含「竹」字",
+      "count": 33,
+      "eligible": true
+    },
+    {
+      "id": "pattern_instrument",
+      "label": "乐器",
+      "count": 31,
+      "eligible": true
+    },
+    {
+      "id": "char_梅",
+      "label": "含「梅」字",
+      "count": 28,
+      "eligible": true
+    },
+    {
+      "id": "theme_13",
+      "label": "柳树",
+      "count": 28,
+      "eligible": true
+    },
+    {
+      "id": "pattern_myth",
+      "label": "神话",
+      "count": 24,
+      "eligible": true
+    },
+    {
+      "id": "pattern_festival",
+      "label": "节日",
+      "count": 23,
+      "eligible": true
+    },
+    {
+      "id": "pattern_exclamation",
+      "label": "感叹句",
+      "count": 11,
+      "eligible": false
+    },
+    {
+      "id": "dyn_37",
+      "label": "汉朝",
+      "count": 9,
+      "eligible": false
+    },
+    {
+      "id": "dyn_pre_qin",
+      "label": "先秦",
+      "count": 6,
+      "eligible": false
+    },
+    {
+      "id": "pattern_spring_festival",
+      "label": "春节",
+      "count": 5,
+      "eligible": false
+    },
+    {
+      "id": "dyn_38",
+      "label": "清朝",
+      "count": 4,
+      "eligible": false
+    },
+    {
+      "id": "dyn_jin",
+      "label": "晋朝",
+      "count": 3,
+      "eligible": false
+    },
+    {
+      "id": "dyn_32",
+      "label": "元朝",
+      "count": 1,
+      "eligible": false
+    },
+    {
+      "id": "dyn_southnorth",
+      "label": "南北朝",
+      "count": 1,
+      "eligible": false
+    },
+    {
+      "id": "dyn_36",
+      "label": "明朝",
+      "count": 1,
+      "eligible": false
+    },
+    {
+      "id": "dyn_33",
+      "label": "南唐朝",
+      "count": 0,
+      "eligible": false
+    },
+    {
+      "id": "meta_31",
+      "label": "婉约",
+      "count": 0,
+      "eligible": false
+    },
+    {
+      "id": "meta_30",
+      "label": "豪放",
+      "count": 0,
+      "eligible": false
+    }
+  ]
+}

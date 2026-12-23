@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#253d35" />
+<title>诗间 · 一日一题</title>
+<style>
+:root{--ink:#243a32;--muted:#758078;--paper:#f6f3eb;--card:#fffdf8;--line:#e7e1d5;--green:#36594b;--green2:#e8efe9;--rust:#a9674d;--gold:#b58d50;--shadow:0 18px 55px rgba(40,54,45,.08)}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 12% 5%,#eee9dc 0,transparent 28rem),var(--paper);color:var(--ink);font-family:ui-serif,"Noto Serif SC","Songti SC",serif;min-height:100vh}button,input,textarea{font:inherit}.wrap{width:min(960px,calc(100% - 32px));margin:0 auto;padding:26px 0 64px}header{display:flex;align-items:center;justify-content:space-between;margin-bottom:32px;gap:14px}.brand{display:flex;align-items:center;gap:12px}.seal{width:42px;height:42px;border:1px solid #b9a98e;color:var(--rust);display:grid;place-items:center;border-radius:50%;font-size:21px;background:#fbf8f0}.brand-name{font-size:21px;letter-spacing:.18em;font-weight:650}.brand-sub{font-family:ui-sans-serif,system-ui,sans-serif;font-size:10px;color:var(--muted);letter-spacing:.18em;margin-top:3px}nav{display:flex;gap:7px;align-items:center;flex-wrap:wrap;justify-content:flex-end}.nav-btn{border:1px solid transparent;background:transparent;color:var(--muted);border-radius:999px;padding:9px 13px;cursor:pointer;font:13px ui-sans-serif,system-ui,sans-serif}.nav-btn.active{background:#e8e4d9;color:var(--ink);border-color:#ddd6c8}.hero{text-align:center;margin:0 auto 28px;max-width:680px}.eyebrow{font-family:ui-sans-serif,system-ui,sans-serif;color:var(--rust);font-size:11px;letter-spacing:.24em;text-transform:uppercase}h1{font-size:clamp(34px,6vw,50px);font-weight:500;letter-spacing:.12em;margin:10px 0}.hero p{margin:0;color:var(--muted);font-size:15px;line-height:1.9}.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;max-width:430px;margin:22px auto 0}.stat{background:rgba(255,253,248,.72);border:1px solid var(--line);border-radius:14px;padding:11px 15px;text-align:center}.stat strong{font:600 21px ui-sans-serif,system-ui,sans-serif;display:block;color:var(--green)}.stat span{font:11px ui-sans-serif,system-ui,sans-serif;color:var(--muted);letter-spacing:.08em}.panel{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(20px,4vw,40px);box-shadow:var(--shadow);position:relative;overflow:hidden}.panel:before{content:"";position:absolute;top:0;left:34px;right:34px;height:3px;background:linear-gradient(90deg,transparent,#c5ad82,transparent)}.panel-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:24px;font-family:ui-sans-serif,system-ui,sans-serif}.date{font-size:12px;color:var(--muted);letter-spacing:.08em}.daily-mark{font-size:11px;color:var(--rust);border:1px solid #e8d7cb;background:#fbf3ee;border-radius:999px;padding:6px 11px}.prompt-label{font:12px ui-sans-serif,system-ui,sans-serif;color:var(--muted);letter-spacing:.14em;text-align:center}.tag-list{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:9px;margin:15px auto 14px}.tag{display:inline-flex;align-items:center;justify-content:center;padding:10px 18px;border-radius:999px;background:var(--green2);border:1px solid #d5e0d7;color:var(--green);font-size:21px;letter-spacing:.08em}.tag.secondary-tag{background:#f8eee8;border-color:#ead6cb;color:#9a644d}.instruction{text-align:center;font-size:16px;line-height:1.8;margin:0 auto 8px;color:#4e5e54}rule{height:1px;background:linear-gradient(90deg,transparent,var(--line),transparent);margin:22px 0}textarea{width:100%;min-height:106px;resize:vertical;border:1px solid #ded8cb;border-radius:14px;padding:16px 18px;background:#fffefa;color:var(--ink);font-size:17px;line-height:1.8;outline:none;transition:border .2s,box-shadow .2s}textarea:focus{border-color:#89a091;box-shadow:0 0 0 3px rgba(78,116,94,.1)}textarea::placeholder{color:#b4b1a7}.input-help{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font:11px ui-sans-serif,system-ui,sans-serif;color:#97968e;margin:9px 2px 17px}.actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}.reference-actions{display:flex;justify-content:center;min-height:42px;margin-top:12px}.reference-actions[hidden]{display:none}.primary,.secondary{border-radius:999px;cursor:pointer;font-family:ui-sans-serif,system-ui,sans-serif;transition:transform .15s,background .15s}.primary{border:0;background:var(--green);color:white;padding:13px 32px;font-size:14px;letter-spacing:.06em;box-shadow:0 8px 18px rgba(41,76,59,.16)}.primary:hover{background:#29483b;transform:translateY(-1px)}.secondary{border:1px solid var(--line);background:transparent;color:var(--muted);padding:12px 19px;font-size:13px}.secondary:hover{background:#f7f4ed}.secondary:disabled{opacity:.45;cursor:not-allowed}.feedback{display:none;margin-top:17px;border-radius:14px;padding:13px 16px;font:13px/1.7 ui-sans-serif,system-ui,sans-serif}.feedback.show{display:block}.feedback.error{background:#fbefeb;border:1px solid #eed4ca;color:#89533f}.feedback.ok{background:#edf4ee;border:1px solid #d8e6db;color:#365b46}.poem-result{display:none;margin-top:23px;padding:24px 18px 20px;border-radius:18px;background:linear-gradient(135deg,#f8f5ed,#f2efe5);border:1px solid #e6dece;text-align:center}.poem-result.show{display:block;animation:rise .35s ease}@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}.saved-label{display:inline-block;font:11px ui-sans-serif,system-ui,sans-serif;letter-spacing:.1em;color:#52745f;background:#e6eee6;border-radius:999px;padding:6px 11px;margin-bottom:12px}.poem-title{font-size:24px;font-weight:500;letter-spacing:.08em;margin:0 0 7px}.poem-author{font:12px ui-sans-serif,system-ui,sans-serif;color:var(--muted);margin-bottom:18px}.poem-text{font-size:18px;line-height:2.05;white-space:pre-line;letter-spacing:.04em;margin:0;color:#35463d}.poem-note{font:11px ui-sans-serif,system-ui,sans-serif;color:#929187;margin-top:17px}.footnote{text-align:center;font:11px/1.8 ui-sans-serif,system-ui,sans-serif;color:#99958a;margin:20px auto 0;max-width:620px}.view{display:none}.view.active{display:block}.view.active.enter-from-right{animation:viewEnterFromRight .32s ease both}.view.active.enter-from-left{animation:viewEnterFromLeft .32s ease both}@keyframes viewEnterFromRight{from{opacity:0;transform:translateX(18px)}to{opacity:1;transform:translateX(0)}}@keyframes viewEnterFromLeft{from{opacity:0;transform:translateX(-18px)}to{opacity:1;transform:translateX(0)}}@media(prefers-reduced-motion:reduce){.view.active.enter-from-right,.view.active.enter-from-left{animation:none}}.collection-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:19px}.collection-head h2{font-size:27px;font-weight:500;letter-spacing:.08em;margin:0 0 5px}.collection-head p{font-size:12px;color:var(--muted);margin:0;font-family:ui-sans-serif,system-ui,sans-serif}.collection-list{display:grid;gap:12px}.entry{border:1px solid var(--line);border-radius:16px;background:var(--card);padding:19px 21px}.entry-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:9px;flex-wrap:wrap}.entry-date{font:11px ui-sans-serif,system-ui,sans-serif;color:#a09c91}.entry h3{font-size:19px;font-weight:500;margin:0 0 3px}.entry-meta{font:11px ui-sans-serif,system-ui,sans-serif;color:var(--muted);margin-bottom:11px}.entry-poem{white-space:pre-line;line-height:1.9;font-size:15px;color:#536258;margin:0}.empty{text-align:center;padding:56px 20px;color:#969287;font-size:14px;line-height:2}.empty .symbol{font-size:34px;color:#c1b69f;margin-bottom:10px}.bottom-tools{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:20px}.tiny-btn{font:11px ui-sans-serif,system-ui,sans-serif;border:0;background:none;color:#9a978d;cursor:pointer;text-decoration:underline;text-underline-offset:3px;padding:7px}.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#273e35;color:#fff;padding:11px 18px;border-radius:999px;font:12px ui-sans-serif,system-ui,sans-serif;box-shadow:0 8px 25px #0002;transition:.25s;z-index:20;max-width:calc(100% - 30px);text-align:center}.toast.show{opacity:1;transform:translate(-50%,0)}dialog{width:min(520px,calc(100% - 28px));border:1px solid var(--line);border-radius:22px;padding:0;background:var(--card);color:var(--ink);box-shadow:0 24px 80px #1e30274a}dialog::backdrop{background:#1d2b25a6;backdrop-filter:blur(3px)}.dialog-head{display:flex;align-items:center;justify-content:space-between;padding:20px 22px 12px}.dialog-head h2{font-size:22px;font-weight:500;margin:0}.dialog-body{padding:0 24px 24px;font:14px/1.95 ui-sans-serif,system-ui,sans-serif;color:#56645b}.dialog-body ol{padding-left:21px;margin:4px 0 15px}.dialog-body li{padding-left:4px;margin:5px 0}.dialog-close{border:1px solid var(--line);background:#fffaf0;border-radius:50%;width:32px;height:32px;cursor:pointer;color:var(--muted)}.mini-label{display:inline-block;background:#edf2ed;color:#476251;padding:3px 8px;border-radius:6px;font-size:12px}
+/* v5.1: cleaner poetry collection, concise tag interactions, and bidirectional view motion */
+.tag-trigger{cursor:pointer;gap:8px;transition:transform .15s,box-shadow .15s}
+.tag-trigger:hover{transform:translateY(-1px);box-shadow:0 4px 12px rgba(40,54,45,.10)}
+.tag-trigger:focus-visible,.nav-btn:focus-visible,.tiny-btn:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.tag-help-mark{font:11px ui-sans-serif,system-ui,sans-serif;opacity:.62;letter-spacing:0}
+.site-footer{display:flex;align-items:center;justify-content:center;gap:10px 20px;flex-wrap:wrap;margin:27px auto 0;padding-top:16px;border-top:1px solid var(--line);font:11px/1.8 ui-sans-serif,system-ui,sans-serif;color:var(--muted)}
+.footer-meta{display:flex;align-items:center;justify-content:center;gap:9px;flex-wrap:wrap}
+.footer-actions{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap}
+.version{letter-spacing:.08em;color:var(--ink)}
+.feedback-link{color:var(--rust)}
+.tag-kind{font-size:11px;color:var(--rust);letter-spacing:.08em;margin:0 0 8px}
+.tag-dialog-tip{padding-top:12px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+.contact-placeholder{padding:10px 12px;border:1px dashed var(--line);border-radius:10px;background:rgba(160,150,130,.06);font-size:12px}
+#feedbackDraft{min-height:120px;margin:6px 0 0;font:14px/1.8 ui-sans-serif,system-ui,sans-serif}
+.theme-toggle{white-space:nowrap}
+body.dark{color-scheme:dark;--ink:#e7ece7;--muted:#a9b5ad;--paper:#17211d;--card:#202d27;--line:#39483f;--green:#9eb9a7;--green2:#2b4035;--rust:#d29b7d;--gold:#c8a86d;--shadow:0 18px 55px rgba(0,0,0,.24);background:radial-gradient(circle at 12% 5%,#283a31 0,transparent 28rem),var(--paper);color:var(--ink)}
+body.dark .seal{background:#26362e;border-color:#536558;color:#e0ad91}
+body.dark .nav-btn{color:#aab8ae}
+body.dark .nav-btn.active{background:#34463b;color:#f0f3ef;border-color:#4b5e51}
+body.dark .stat{background:rgba(32,45,39,.88);border-color:var(--line)}
+body.dark .stat strong{color:#b4cfbd}body.dark .primary{background:#6e917a;color:#142219}body.dark .primary:hover{background:#82a58d;color:#122017}
+body.dark .panel,body.dark .entry{background:var(--card);border-color:var(--line)}
+body.dark .panel:before{opacity:.55}
+body.dark .daily-mark{background:#392f2a;border-color:#684c3f;color:#e1ad91}
+body.dark .tag{background:#2b4035;border-color:#496253;color:#c5ddcc}
+body.dark .tag.secondary-tag{background:#44342f;border-color:#67483d;color:#e2b49b}
+body.dark .instruction{color:#c3d0c6}
+body.dark .pool-note,body.dark .input-help,body.dark .footnote{color:#9ba79e}
+body.dark textarea{background:#18231e;border-color:#46564b;color:var(--ink)}
+body.dark textarea::placeholder{color:#748178}
+body.dark .secondary{color:#bdc8bf;border-color:var(--line)}
+body.dark .secondary:hover{background:#2c3b33}
+body.dark .feedback.error{background:#402e2b;border-color:#67463e;color:#efb6a2}
+body.dark .feedback.ok{background:#2b4035;border-color:#47624f;color:#c5ddcc}
+body.dark .poem-result{background:linear-gradient(135deg,#29382f,#243129);border-color:#48584b}
+body.dark .poem-text,body.dark .entry-poem{color:#d2ded5}
+body.dark .saved-label{background:#31483a;color:#c5ddcc}
+body.dark .poem-note,body.dark .entry-date{color:#a2ada4}
+body.dark .empty{color:#aab5ac}
+body.dark .empty .symbol{color:#718276}
+body.dark .dialog-body{color:#c5d0c8}
+body.dark .dialog-close{background:#29372f;border-color:var(--line);color:#cdd7cf}
+body.dark .mini-label{background:#2c4035;color:#c6d9cb}
+body.dark .contact-placeholder{background:#26352d}
+body.dark .site-footer{border-color:var(--line)}
+body.dark .version{color:#d6e0d8}
+body.dark .toast{background:#dce7df;color:#1c2a22}
+
+.auth-label{display:block;font:12px ui-sans-serif,system-ui,sans-serif;color:var(--muted);margin:12px 0 6px}
+.auth-input{display:block;width:100%;border:1px solid var(--line);border-radius:11px;padding:12px 13px;background:var(--card);color:var(--ink);font:14px ui-sans-serif,system-ui,sans-serif;outline:none}
+.auth-input:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(78,116,94,.12)}
+.auth-actions{margin-top:17px;display:grid;grid-template-columns:1fr 1fr;gap:10px}.auth-actions button{width:100%;min-width:0;min-height:44px;padding:12px 18px;font-size:14px;letter-spacing:.04em;display:inline-flex;align-items:center;justify-content:center}
+
+.google-logo{display:block;flex:0 0 20px;width:20px;height:20px;object-fit:contain;background:transparent;border:0;border-radius:0;padding:0;mix-blend-mode:normal}
+.answer-actions{position:relative;min-height:46px;align-items:center}
+.answer-actions #submitBtn{position:relative;z-index:1}
+.answer-actions .reference-actions{position:absolute;left:calc(50% + 86px);top:auto;bottom:2px;transform:none;margin:0;min-height:0;justify-content:flex-start;z-index:2}
+.answer-actions .reference-actions[hidden]{display:none}
+.reference-actions .secondary{min-width:0;padding:9px 11px;font-size:11px;white-space:nowrap}
+.answer-actions .reference-actions:not([hidden]){animation:referencePop .28s cubic-bezier(.2,.8,.2,1) both}
+@keyframes referencePop{from{opacity:0;transform:translate(8px,8px) scale(.94)}to{opacity:1;transform:translate(0,0) scale(1)}}
+textarea.input-shake{animation:inputShake .28s ease}
+@keyframes inputShake{0%,100%{transform:translateX(0)}20%,60%{transform:translateX(-4px)}40%,80%{transform:translateX(4px)}}
+.poem-result.answer-success{animation:rise .35s ease,answerSuccess .52s ease .08s}
+@keyframes answerSuccess{0%{box-shadow:0 0 0 0 rgba(68,111,79,0)}45%{box-shadow:0 0 0 5px rgba(68,111,79,.16)}100%{box-shadow:0 0 0 0 rgba(68,111,79,0)}}
+@media(max-width:600px){.answer-actions .reference-actions{left:calc(50% + 55px);bottom:4px}.auth-actions button{min-height:44px;padding:11px 12px;font-size:14px}.answer-actions .reference-actions .secondary{padding:7px 4px;font-size:9px;letter-spacing:-.06em}.answer-actions .primary{padding:11px 18px;font-size:13px}}
+@media(prefers-reduced-motion:reduce){.answer-actions .reference-actions:not([hidden]),textarea.input-shake,.poem-result.answer-success{animation:none!important}}
+
+.auth-message{display:none;margin-top:13px;padding:10px 12px;border-radius:10px;background:var(--green2);color:var(--green);font:12px/1.7 ui-sans-serif,system-ui,sans-serif;overflow-wrap:anywhere}
+.auth-message.show{display:block}.auth-message.error{background:#fbefeb;color:#89533f}
+.auth-footnote{font-size:11px;color:var(--muted);margin:17px 0 0;line-height:1.8}
+.oauth-divider{display:flex;align-items:center;gap:12px;margin:17px 0 12px;color:var(--muted);font:11px ui-sans-serif,system-ui,sans-serif}
+.oauth-divider:before,.oauth-divider:after{content:"";height:1px;background:var(--line);flex:1}
+.oauth-actions{display:flex;justify-content:center;gap:9px}
+.oauth-btn{display:flex;align-items:center;justify-content:center;gap:9px;min-height:43px;padding:9px 10px;color:var(--ink);background:var(--card)}
+.oauth-note{font-size:11px;line-height:1.7;color:var(--muted);margin:9px 0 0;text-align:center}
+body.dark .auth-input{background:#1d2923;border-color:var(--line);color:var(--ink)}
+body.dark .oauth-btn{background:var(--card);color:var(--ink)}
+@media(max-width:480px){.oauth-actions{grid-template-columns:1fr}.oauth-btn{width:100%}}
+
+@media(max-width:600px){.wrap{width:min(100% - 22px,960px);padding-top:17px}header{align-items:flex-start;margin-bottom:27px}.brand-name{font-size:18px}.brand-sub{font-size:9px}nav{gap:3px}.nav-btn{padding:8px 9px;font-size:11px}.panel{border-radius:19px}.tag{font-size:18px;padding:9px 14px}.poem-text{font-size:17px}.panel-top{align-items:flex-start}.collection-head{align-items:flex-start;flex-direction:column}.daily-mark{white-space:nowrap}}
+
+/* v5.9.0 account sync and sponsorship */
+.ticket-privacy{font-size:11px;line-height:1.75;color:var(--muted);margin:10px 0 14px}
+.ticket-status{font-size:12px;line-height:1.8;color:var(--green);margin:12px 0 0;overflow-wrap:anywhere}
+.nav-btn.member-account{color:#b28a35;font-weight:700}
+body.dark .nav-btn.member-account{color:#e2c36e}
+.account-state{display:flex;justify-content:space-between;align-items:center;gap:12px;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:14px 0;background:var(--green2);font-size:13px}
+.account-state strong{color:var(--green)}
+.account-sync-note{font-size:11px;line-height:1.7;color:var(--muted);margin:10px 0 14px}
+.sponsor-copy{font-size:14px;line-height:1.9;color:var(--muted)}
+.sponsor-cta{color:#fff!important;background:var(--green);border:1px solid var(--green);border-radius:999px;text-decoration:none;padding:8px 14px;font-weight:650;transition:opacity .15s,transform .15s}
+.sponsor-cta:hover{opacity:.9;transform:translateY(-1px)}
+body.dark .sponsor-cta{color:#fff!important;background:#496d59;border-color:#496d59}
+.footer-policy{color:var(--muted);text-decoration:underline;text-underline-offset:3px}
+.member-next-wrap{margin-top:20px}
+.member-next-btn{min-width:150px}
+.sponsor-tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0}
+.sponsor-tier{border:1px solid var(--line);border-radius:14px;padding:12px 8px;text-align:center;background:rgba(160,150,130,.05)}
+.sponsor-tier strong{display:block;font:600 24px ui-sans-serif,system-ui,sans-serif;color:var(--ink)}
+.sponsor-tier span{display:block;font-size:11px;color:var(--muted);margin:3px 0 8px}
+.sponsor-tier button{font:11px ui-sans-serif,system-ui,sans-serif;color:var(--muted);background:var(--green2);border:0;border-radius:999px;padding:6px 8px}
+.sponsor-tier button:disabled{opacity:.75;cursor:not-allowed}
+@media(max-width:420px){.sponsor-tiers{gap:6px}.sponsor-tier{padding:10px 4px}.sponsor-tier strong{font-size:21px}}
+
+
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="brand"><div class="seal">诗</div><div><div class="brand-name">诗间</div><div class="brand-sub">ONE VERSE A DAY</div></div></div>
+  <nav aria-label="页面导航"><button class="nav-btn active" id="navToday" type="button">今日题目</button><button class="nav-btn" id="navCollection" type="button">我的诗笺</button><button class="nav-btn" id="accountBtn" type="button">邮箱登录</button><button class="nav-btn theme-toggle" id="themeBtn" type="button" aria-label="切换深色模式">☾ 深色模式</button></nav>
+</header>
+<section class="hero"><div class="eyebrow">A LITTLE POETRY EVERY DAY</div><h1>一日一题</h1><p>每天第一题对所有人相同。<br>凭记忆写下一句符合全部标签的古典诗歌，答对后读完整首。会员还可继续挑战。</p><div class="stats"><div class="stat"><strong id="statCollected">0</strong><span>答题收录次数</span></div><div class="stat"><strong id="statStreak">0</strong><span>连续完成天数</span></div></div></section>
+<main>
+<section class="view active" id="todayView"><div class="panel">
+  <div class="panel-top"><span class="date" id="todayDate"></span><span class="daily-mark">✦ 每天第一题相同</span></div>
+  <div id="taskArea">
+    <div class="prompt-label">今日标签</div><div class="tag-list" id="todayTags"></div>
+    <p class="instruction" id="instruction">请写出一句同时符合以上标签的古诗词。</p>
+    <div class="rule"></div>
+    <form id="answerForm"><textarea id="answerInput" maxlength="160" placeholder="写下一句诗（按 Enter 提交，Shift + Enter 换行）" aria-label="输入诗句"></textarea>
+    <div class="input-help"><span>可输入整句，也可输入连续半句（至少 4 个汉字）</span></div>
+    <div class="actions answer-actions"><button class="primary" id="submitBtn" type="submit">提交诗句</button><div class="reference-actions" id="referenceActions" hidden><button class="secondary" id="referenceBtn" type="button">看一个参考答案</button></div></div></form>
+    <div class="feedback" id="feedback" role="status"></div><div class="poem-result" id="poemResult"></div>
+  </div>
+  <div id="completedArea" hidden></div><div id="exhaustedArea" hidden class="empty"><div class="symbol">✧</div>目前没有符合候选数量范围的诗歌标签可供出题。<br>请检查 data/poems.json 和 data/tags.json。</div>
+</div><p class="footnote">匹配规则：答案必须是题库正文中的连续完整诗句或分句，忽略标点和空格，并同时符合当天全部标签。</p></section>
+<section class="view" id="collectionView"><div class="collection-head"><div><h2>我的诗笺</h2><p>答对后收录的诗词会保存在这里。</p></div><div class="date" id="collectionCount">共 0 次收录</div></div><div class="collection-list" id="collectionList"></div><div class="bottom-tools"><button class="tiny-btn" id="exportBtn" type="button">导出我的诗笺</button><button class="tiny-btn" id="clearBtn" type="button">清空本机记录</button></div></section>
+</main>
+<footer class="site-footer">
+  <div class="footer-meta"><span class="version">诗间 v5.10.0</span><a class="footer-policy" href="./privacy.html">隐私政策</a><a class="footer-policy" href="./terms.html">服务条款</a></div>
+  <div class="footer-actions"><button class="tiny-btn feedback-link" id="feedbackBtn" type="button">联系作者 / 意见反馈</button><button class="tiny-btn sponsor-cta" id="sponsorBtn" type="button">♡ 赞助诗间</button></div>
+</footer>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+<dialog id="tagDialog" aria-labelledby="tagDialogTitle">
+  <div class="dialog-head"><h2 id="tagDialogTitle">标签说明</h2><button class="dialog-close" type="button" data-close-dialog="tagDialog" aria-label="关闭">×</button></div>
+  <div class="dialog-body"><div class="tag-kind" id="tagDialogKind"></div><p id="tagDialogDescription"></p><p class="tag-dialog-tip">说明：标签用于筛选题目，不代表对作品的唯一解读。涉及风格、主题判断时，可能存在不同理解。</p></div>
+</dialog>
+<dialog id="contactDialog" aria-labelledby="contactDialogTitle">
+  <div class="dialog-head"><h2 id="contactDialogTitle">提交反馈</h2><button class="dialog-close" type="button" data-close-dialog="contactDialog" aria-label="关闭">×</button></div>
+  <div class="dialog-body">
+    <form id="feedbackTicketForm">
+      <label class="auth-label" for="feedbackType">问题类型</label>
+      <select id="feedbackType" class="auth-input" required>
+        <option value="诗词内容纠错">诗词内容纠错</option>
+        <option value="标签问题">标签问题</option>
+        <option value="题目与答题">题目与答题</option>
+        <option value="账号与登录">账号与登录</option>
+        <option value="会员与支付">会员与支付</option>
+        <option value="页面显示与操作">页面显示与操作</option>
+        <option value="功能建议">功能建议</option>
+        <option value="其他">其他</option>
+      </select>
+      <label class="auth-label" for="feedbackDraft">具体描述</label>
+      <textarea id="feedbackDraft" rows="5" maxlength="2000" placeholder="请尽量写明作品名称、题目日期、操作步骤或你期望的改进……" required></textarea>
+      <p class="ticket-privacy">提交后会为你生成邮件草稿，并尝试打开本机邮件客户端；请检查内容后手动点击发送。若未自动打开，请直接发邮件至 support@shijianquizcom.com。</p>
+      <div class="actions"><button class="primary" id="submitTicketBtn" type="submit">提交反馈</button></div>
+    </form>
+    <p class="ticket-status" id="ticketStatus" role="status" aria-live="polite"></p>
+  </div>
+</dialog>
+<dialog id="referenceConfirmDialog" aria-labelledby="referenceConfirmTitle">
+  <div class="dialog-head"><h2 id="referenceConfirmTitle">查看参考答案？</h2><button class="dialog-close" type="button" data-close-dialog="referenceConfirmDialog" aria-label="关闭">×</button></div>
+  <div class="dialog-body">
+    <p>查看参考答案后，这道题将结束，这首参考作品不会收录到“我的诗笺”。会员账号仍可开始下一道题。</p>
+    <p>确定现在查看吗？</p>
+    <div class="actions"><button class="secondary" id="cancelReferenceBtn" type="button">再想想</button><button class="primary" id="confirmReferenceBtn" type="button">确认查看</button></div>
+  </div>
+</dialog>
+<dialog id="sponsorDialog" aria-labelledby="sponsorDialogTitle">
+  <div class="dialog-head"><h2 id="sponsorDialogTitle">支持诗间</h2><button class="dialog-close" type="button" data-close-dialog="sponsorDialog" aria-label="关闭">×</button></div>
+  <div class="dialog-body">
+    <p class="sponsor-copy">如果诗间给你的日常带来一点乐趣，欢迎赞助项目维护与诗词资料整理。赞助为一次性自愿支持，不影响免费使用，也不会自动开通会员权益。</p>
+    <div class="sponsor-tiers" aria-label="赞助金额选项">
+      <div class="sponsor-tier"><strong>€2</strong><span>小小支持</span><button type="button" disabled>即将开放</button></div>
+      <div class="sponsor-tier"><strong>€5</strong><span>感谢支持</span><button type="button" disabled>即将开放</button></div>
+      <div class="sponsor-tier"><strong>€10</strong><span>特别感谢</span><button type="button" disabled>即将开放</button></div>
+    </div>
+    <p class="ticket-privacy" id="sponsorStatus">金额已确定为欧元 €2、€5、€10。Stripe 正式收款账户尚未连接，付款入口暂未开放。</p>
+  </div>
+</dialog>
+<dialog id="accountDialog" aria-labelledby="accountDialogTitle">
+  <div class="dialog-head"><h2 id="accountDialogTitle">诗间账号</h2><button class="dialog-close" type="button" data-close-dialog="accountDialog" aria-label="关闭">×</button></div>
+  <div class="dialog-body">
+    <div id="authFormPanel">
+      <p>使用邮箱和密码注册或登录，也可以选择第三方账号。</p>
+      <label class="auth-label" for="authEmail">邮箱</label>
+      <input id="authEmail" class="auth-input" type="email" autocomplete="email" placeholder="name@example.com" required>
+      <label class="auth-label" for="authPassword">密码</label>
+      <input id="authPassword" class="auth-input" type="password" autocomplete="current-password" minlength="8" placeholder="至少 8 位" required>
+      <div class="actions auth-actions"><button class="primary" id="authSignInBtn" type="button">登录</button><button class="secondary" id="authSignUpBtn" type="button">注册</button></div>
+      <div class="oauth-divider"><span>或使用第三方账号</span></div>
+      <div class="actions oauth-actions">
+        <button class="secondary oauth-btn" id="authGoogleBtn" type="button"><img class="google-logo" src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Google_Favicon_2025.svg" alt="" width="20" height="20" referrerpolicy="no-referrer">使用 Google 登录</button>
+      </div>
+      <p class="oauth-note">使用 Google 账号安全登录。</p>
+      <div class="actions"><button class="tiny-btn" id="authResetBtn" type="button">忘记密码？发送重置邮件</button></div>
+    </div>
+    <div id="authAccountPanel" hidden>
+      <p>当前已登录：</p><p><strong id="authAccountEmail"></strong></p>
+      <div class="account-state"><span>当前账户状态</span><strong id="accountMembershipStatus">普通用户</strong></div>
+      <p class="account-sync-note" id="accountSyncStatus">诗笺与答题记录将在登录后同步到云端。</p>
+      <div class="actions"><button class="secondary" id="authSignOutBtn" type="button">退出登录</button></div>
+    </div>
+    <div id="authRecoveryPanel" hidden>
+      <p>设置新密码</p><input id="authNewPassword" class="auth-input" type="password" minlength="8" autocomplete="new-password" placeholder="新密码至少 8 位">
+      <div class="actions"><button class="primary" id="authUpdatePasswordBtn" type="button">更新密码</button></div>
+    </div>
+    <div class="auth-message" id="authMessage" role="status" aria-live="polite"></div>
+    <p class="auth-footnote">账号由 Supabase 验证。登录后，诗笺和答题进度会安全同步到云端；退出登录后仍可继续使用本机访客记录。</p>
+  </div>
+</dialog>
+
+<script>
+'use strict';
+const STORAGE_KEY='shijian_daily_poem_v3';
+const THEME_KEY='shijian_theme_v1';
+const CATALOG_CACHE_KEY='shijian_full_catalog_cache_v1';
+const APP_VERSION='5.10.0';
+const TICKET_STORAGE_KEY='shijian_feedback_tickets_v1';
+const USER_STORAGE_PREFIX=STORAGE_KEY+'_user_';
+const VISITOR_STORAGE_KEY='shijian_visitor_id_v1';
+const VISITOR_DAILY_KEY='shijian_visitor_daily_v1';
+const START_DATE='2026-01-01';
+let MIN_POOL=20,MAX_POOL=50;
+let poetryWorks=[],poemTagIndex=new Map(),eligibleCandidateTags=[],pairCountCache=new Map();
+const TASK_SCHEDULE_CACHE_KEY='shijian_task_schedule_v7';
+const SUPABASE_URL='https://ccrddvrcjzmkhjbcgttn.supabase.co';
+const SUPABASE_PUBLISHABLE_KEY='sb_publishable_qMMGedcgAiSzqzGtmM6qVg_XEZOnueE';
+let supabaseClient=null,supabaseInitPromise=null,authSession=null,authRecoveryMode=false,cloudCatalogLoaded=false;
+let activeUserId=null,membershipStatus='regular',cloudSaveTimer=null,accountSwitchPromise=Promise.resolve(),analyticsSent=false;
+const NUMBER_RE=/[0-9〇零一二三四五六七八九十百千万两壹贰叁肆伍陆柒捌玖]/;
+const $=id=>document.getElementById(id);
+let poems=[],tags=[],state={daily:{},records:[]},todayTask=null,todayRecord=null;
+let shownLocalDate=localISO();
+
+async function loadData(){
+  const [p,t]=await Promise.all([fetch('./data/poems.json'),fetch('./data/tags.json')]);
+  if(!p.ok||!t.ok) throw new Error('诗库文件读取失败');
+  const pj=await p.json(),tj=await t.json();
+  poems=pj.poems||[];tags=tj.tags||[];MIN_POOL=Number(tj.min_answerable_poems)||20;MAX_POOL=Number(tj.max_answerable_poems)||50;
+  if(!poems.length||!tags.length) throw new Error('诗库或标签文件为空');
+  if(MIN_POOL!==20||MAX_POOL!==50)console.warn('标签候选范围当前为',MIN_POOL,'至',MAX_POOL,'；预期值为20至50。');
+  // 先读本地文件；离线题目不应等待 Supabase 或账号 SDK 加载。
+  try{const cached=JSON.parse(localStorage.getItem(CATALOG_CACHE_KEY)||'null');if(cached&&Array.isArray(cached.poems))mergeCloudRows(cached.poems);}catch(cacheError){console.warn('本机诗库缓存读取失败',cacheError)}
+  rebuildPoemIndexes();
+}
+
+async function initSupabase(){
+  if(supabaseClient)return;
+  if(!supabaseInitPromise){
+    supabaseInitPromise=(async()=>{
+      const {createClient}=await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0/+esm');
+      supabaseClient=createClient(SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
+      supabaseClient.auth.onAuthStateChange((event,session)=>{
+        authSession=session;
+        if(event==='PASSWORD_RECOVERY'){authRecoveryMode=true;updateAuthUI(session);if(!$('accountDialog').open)$('accountDialog').showModal();}
+        else if(event==='SIGNED_IN')authRecoveryMode=false;
+        updateAuthUI(session);
+        if(event==='SIGNED_IN'||event==='SIGNED_OUT')setTimeout(()=>{accountSwitchPromise=accountSwitchPromise.then(()=>activateAccountSession(session)).catch(err=>console.warn('账号数据切换失败',err));},0);
+      });
+      const {data,error}=await supabaseClient.auth.getSession();
+      if(error)throw error;
+      authSession=data.session;updateAuthUI(authSession);
+    })();
+  }
+  try{await supabaseInitPromise;}catch(error){supabaseInitPromise=null;supabaseClient=null;throw error;}
+}
+function mergeCloudRows(rows){
+  const knownTitles=new Set(poems.map(p=>`${p.title}|${p.author}`));
+  const knownTexts=new Set(poems.map(p=>normalize(p.text)));
+  let added=0;
+  for(const row of rows||[]){
+    if(!row||!row.title||!row.author||!row.text)continue;
+    const titleKey=`${row.title}|${row.author}`,textKey=normalize(row.text);
+    if(knownTitles.has(titleKey)||knownTexts.has(textKey))continue;
+    poems.push({...row,tags:Array.isArray(row.tags)?row.tags:[]});
+    knownTitles.add(titleKey);knownTexts.add(textKey);added++;
+  }
+  console.info(`云端缓存读取 ${rows?.length||0} 首，去重后新增 ${added} 首；当前题库 ${poems.length} 首。`);
+  return added;
+}
+async function loadCloudCatalog(){
+  if(!supabaseClient)throw new Error('Supabase 未连接');
+  const {data,error}=await supabaseClient.from('poems_catalog').select('*').order('id');
+  if(error)throw error;
+  mergeCloudRows(data||[]);rebuildPoemIndexes();cloudCatalogLoaded=true;
+  try{localStorage.setItem(CATALOG_CACHE_KEY,JSON.stringify({version:1,savedAt:new Date().toISOString(),poems:data||[]}));}catch(e){console.warn('云端诗库缓存写入失败（可能是浏览器空间不足）',e)}
+  return data||[];
+}
+
+function stateStorageKey(userId=activeUserId){return userId?USER_STORAGE_PREFIX+userId:STORAGE_KEY}
+function readStateFromStorage(key){try{const raw=localStorage.getItem(key);if(raw){const x=JSON.parse(raw);if(x&&x.daily&&Array.isArray(x.records))return x}}catch(e){console.warn('本地记录读取失败',e)}return null}
+function loadState(){
+  state=readStateFromStorage(STORAGE_KEY)||{daily:{},records:[]};
+  // Migrate completed entries from the previous release, without blocking future repeats.
+  if(!state._migrated){
+    try{const old=JSON.parse(localStorage.getItem('shijian_daily_poem_v2')||'null');if(old&&old.completed){for(const [date,item] of Object.entries(old.completed)){if(state.records.some(r=>r.date===date))continue;state.records.push({date,tagLabels:[item.tag],poemId:item.poemId,submitted:item.submitted||'',attempts:0,assisted:false,migrated:true});state.daily[date]={tagIds:[],tagLabels:[item.tag],attempts:0,solved:true,poemId:item.poemId,submitted:item.submitted||'',assisted:false};}}}catch(e){}
+    state._migrated=true;saveState();
+  }
+  let cleanedReferenceRecords=false;
+  for(const [date,daily] of Object.entries(state.daily)){
+    const oldReference=state.records.find(record=>record.date===date&&record.assisted);
+    if(oldReference||daily.assisted){daily.referenceViewed=true;daily.referencePoemId=oldReference?.poemId||daily.poemId||daily.referencePoemId;daily.solved=false;delete daily.poemId;delete daily.submitted;delete daily.assisted;cleanedReferenceRecords=true;}
+  }
+  if(cleanedReferenceRecords){state.records=state.records.filter(record=>!record.assisted);saveState()}
+}
+function mergeAccountStates(a,b){
+  const left=a&&a.daily&&Array.isArray(a.records)?a:{daily:{},records:[]},right=b&&b.daily&&Array.isArray(b.records)?b:{daily:{},records:[]};
+  const daily={...left.daily};
+  for(const [date,item] of Object.entries(right.daily)){
+    const old=daily[date];
+    if(!old){daily[date]=item;continue}
+    const preferRight=((item.attempts||0)>(old.attempts||0))||(item.solved&&!old.solved)||(item.referenceViewed&&!old.solved&&!old.referenceViewed);
+    const merged=preferRight?{...old,...item}:{...item,...old};
+    const roundMap=new Map();
+    for(const round of [...(old.memberRounds||[]),...(item.memberRounds||[])]){
+      if(!round?.roundId)continue;
+      const previous=roundMap.get(round.roundId);
+      const score=x=>(x.solved?100000:0)+(x.referenceViewed?50000:0)+(x.attempts||0);
+      if(!previous||score(round)>score(previous))roundMap.set(round.roundId,round);
+    }
+    merged.memberRounds=[...roundMap.values()].sort((x,y)=>(x.createdAt||'').localeCompare(y.createdAt||''));
+    const oldRoundCount=(old.memberRounds||[]).length,rightRoundCount=(item.memberRounds||[]).length;
+    const activeIds=[old.activeRoundId,item.activeRoundId].filter(Boolean);const activeCandidates=merged.memberRounds.filter(round=>activeIds.includes(round.roundId));activeCandidates.sort((x,y)=>(y.createdAt||'').localeCompare(x.createdAt||''));merged.activeRoundId=activeCandidates[0]?.roundId||merged.memberRounds.at(-1)?.roundId||null;
+    daily[date]=merged;
+  }
+  const seen=new Set(),records=[];
+  for(const r of [...left.records,...right.records]){const k=[r.date,r.poemId,normalize(r.submitted||'')].join('|');if(seen.has(k))continue;seen.add(k);records.push(r)}
+  records.sort((x,y)=>(x.date||'').localeCompare(y.date||''));
+  return {daily,records,_migrated:true};
+}
+function saveState(){try{localStorage.setItem(stateStorageKey(),JSON.stringify(state));if(activeUserId)scheduleCloudSave();return true}catch(e){showToast('浏览器本地存储不可用，记录可能无法保存。');return false}}
+function scheduleCloudSave(){if(!activeUserId||!supabaseClient)return;clearTimeout(cloudSaveTimer);cloudSaveTimer=setTimeout(()=>saveAccountData().catch(e=>{console.warn('云端诗笺同步失败',e);$('accountSyncStatus').textContent='云端同步暂时失败，记录仍保存在本机。'}),650)}
+async function saveAccountData(){if(!activeUserId||!supabaseClient)return;const userId=activeUserId;const {error}=await supabaseClient.from('user_poem_data').upsert({user_id:userId,payload:state,updated_at:new Date().toISOString()},{onConflict:'user_id'});if(error)throw error;if(activeUserId===userId&&$('accountSyncStatus'))$('accountSyncStatus').textContent='诗笺与答题记录已同步到云端。'}
+async function refreshMembershipStatus(){membershipStatus='regular';if(!activeUserId||!supabaseClient){updateAuthUI(authSession);return}const {data,error}=await supabaseClient.from('user_profiles').select('membership_status').eq('user_id',activeUserId).maybeSingle();if(error)console.warn('会员状态读取失败',error);else membershipStatus=data?.membership_status==='member'?'member':'regular';updateAuthUI(authSession);const active=getActiveRoundState(localISO());if(active&&(active.solved||active.referenceViewed))renderToday()}
+async function activateAccountSession(session){
+  const nextId=session?.user?.id||null;if(nextId===activeUserId){if(nextId)await refreshMembershipStatus();return}
+  if(activeUserId){clearTimeout(cloudSaveTimer);try{await saveAccountData()}catch(syncError){console.warn('切换账号前云端保存失败，仍保留本机副本',syncError)}try{localStorage.setItem(stateStorageKey(activeUserId),JSON.stringify(state))}catch(e){}}
+  else{try{localStorage.setItem(STORAGE_KEY,JSON.stringify(state))}catch(e){}}
+  activeUserId=nextId;membershipStatus='regular';
+  if(!nextId){state=readStateFromStorage(STORAGE_KEY)||{daily:{},records:[]};render();updateAuthUI(session);return}
+  const accountLocal=readStateFromStorage(stateStorageKey(nextId));
+  const {data,error}=await supabaseClient.from('user_poem_data').select('payload').eq('user_id',nextId).maybeSingle();
+  if(error)throw error;
+  const remote=data?.payload||null;
+  if(accountLocal&&remote)state=mergeAccountStates(accountLocal,remote);
+  else if(accountLocal)state=accountLocal;
+  else if(remote)state=remote;
+  else state=mergeAccountStates({daily:{},records:[]},readStateFromStorage(STORAGE_KEY));
+  state.daily=state.daily||{};state.records=Array.isArray(state.records)?state.records:[];
+  try{localStorage.setItem(stateStorageKey(nextId),JSON.stringify(state))}catch(e){}
+  await saveAccountData();await refreshMembershipStatus();render();
+  if($('accountSyncStatus'))$('accountSyncStatus').textContent='诗笺与答题记录已同步到云端。';
+}
+function localISO(d=new Date()){const y=d.getFullYear(),m=String(d.getMonth()+1).padStart(2,'0'),day=String(d.getDate()).padStart(2,'0');return `${y}-${m}-${day}`}
+function addDays(dateStr,n){const [y,m,d]=dateStr.split('-').map(Number);const x=new Date(Date.UTC(y,m-1,d+n));return `${x.getUTCFullYear()}-${String(x.getUTCMonth()+1).padStart(2,'0')}-${String(x.getUTCDate()).padStart(2,'0')}`}
+function dateLabel(dateStr){const [y,m,d]=dateStr.split('-').map(Number);return new Intl.DateTimeFormat('zh-CN',{year:'numeric',month:'long',day:'numeric',weekday:'long'}).format(new Date(y,m-1,d))}
+function updateLocalClock(){const date=localISO();$('todayDate').textContent=dateLabel(date);if(date!==shownLocalDate){shownLocalDate=date;render();$('todayDate').textContent=dateLabel(date)}}
+function normalize(s){return String(s||'').normalize('NFKC').toLowerCase().replace(/[\s\u3000，。！？；：、,.!?;:'"“”‘’（）()【】\[\]《》〈〉…—·「」『』]/g,'')}
+function fullText(poem){return normalize(poem.text)}
+function matchesPatternText(text,value){
+  const source=String(text||'');
+  if(value==='color')return /[红赤朱丹绯绛绿翠青蓝碧苍白素皓黑乌玄黄金紫黛彩银灰缟]/.test(source);
+  if(value==='animal')return /(?:马|牛|羊|鹿|虎|龙|凤|鸡|鸭|鹅|鸟|鹤|雁|燕|鸥|鸦|雀|鹰|猿|猴|狐|狼|豹|熊|象|蛇|龟|鱼|鲤|鲫|虾|蟹|蛙|蝉|蝶|蜂|蚕|蚁|犬|狗|猫|兔|鼠|猪|驴|骡|骆驼|鲸|鸿|鸾|鹏|鸳鸯|麒麟|凤凰)/.test(source);
+  if(value==='question')return /[？?]|何处|何时|何人|何事|何如|何必|何以|何妨|何曾|谁知|谁怜|谁家|谁解|几时|几度|安得|岂|怎|焉得|何须|何故|何由|何所|何方|何年|谁/.test(source);
+  if(value==='exclamation')return /[！!]|嗟夫|嗟乎|噫|呜呼|哀哉|壮哉|妙哉|快哉|奇哉|痛哉|悲哉|善哉|幸甚至哉|大哉|何其|可叹|吁嗟|噫吁嚱|一何|何等/.test(source);
+  if(value==='instrument')return /琵琶|箜篌|胡笳|羌笛|笙箫|笙簧|箫鼓|簫鼓|玉笛|铁笛|鐵笛|横笛|橫笛|画角|畫角|羯鼓|钟磬|鐘磬|鸣笙|鳴笙|鸣琴|鳴琴|抚琴|撫琴|弹琴|彈琴|鼓瑟|吹笛|吹箫|吹簫|鼓角|琴声|琴聲|笛声|笛聲|笳声|笳聲|笙歌|弦歌|急管|繁弦|五弦|七弦|丝竹|絲竹|管弦|笙管|琴瑟/.test(source);
+  if(value==='festival')return /上元|元宵|元夕|元日|元旦|除夕|除夜|守岁|守歲|岁除|歲除|人日|寒食|清明|端午|重阳|重陽|重九|七夕|中秋|社日|冬至|腊日|臘日|腊八|臘八|乞巧|天中节|天中節|中元|新年|新正|岁朝|歲朝|正旦|重午/.test(source);
+  if(value==='myth')return /西王母|嫦娥|姮娥|精卫|精衛|夸父|女娲|女媧|伏羲|共工|祝融|后羿|羿射|织女|織女|牛郎|麻姑|烛龙|燭龍|羲和|河伯|洛神|鲧禹|鯀禹|蚩尤|天吴|天吳|青女|素娥|瑶池|瑤池|蓬莱|蓬萊|昆仑|崑崙|玉皇|天帝|东皇|東皇|湘妃|湘君|湘灵|湘靈|金乌|金烏|玉兔|五丁|天孙|天孫|牛女|鹊桥|鵲橋|蟠桃|广寒|廣寒|不周山|瀛洲|方丈|八仙|哪吒|雷公|电母|風伯|风伯|雨师|雨師|河鼓|扶桑|玄女|青帝|玄冥|东君|東君|月宫|月宮|天河/.test(source);
+  if(value==='night')return /夜半|夜阑|夜闌|夜深|夜静|夜靜|夜色|长夜|長夜|子夜|清宵|良宵|更阑|更闌|三更|五更|中夜|夜泊|夜宿|夜听|夜聽|夜坐|夜归|夜歸|夜吟|夜渔|夜漁|寒宵|秋宵|春宵|今宵|宵分|宵永|夜行|夜凉|夜涼|夜寒|夜久/.test(source);
+  if(value==='spring_festival')return /元日|元旦|除夕|除夜|守岁|守歲|岁除|歲除|新年|新正|岁朝|歲朝|爆竹|屠苏|屠蘇|桃符|人日|正旦|迎年|献岁|獻歲|开岁|開歲|椒花|春盘|春盤|椒酒|元正|岁首|歲首|岁酒|歲酒|年节|年節/.test(source);
+  return false;
+}
+function matchesTag(poem,tag){
+  if(tag.kind==='theme') return (poem.tags||[]).includes(tag.value);
+  if(tag.kind==='metadata'){const [field,value]=tag.value.split('=');return field==='genre'?poem.genre===value:field==='meter'?poem.meter===value:field==='form'?poem.form===value:field==='style'?poem.style===value:false;}
+  if(tag.kind==='dynasty_group') return tag.value.split('|').includes(poem.dynasty);
+  if(tag.kind==='dynasty') return poem.dynasty===tag.value;
+  if(tag.kind==='character') return fullText(poem).includes(normalize(tag.value));
+  if(tag.kind==='number') return NUMBER_RE.test(poem.text);
+  if(tag.kind==='contains_text') return fullText(poem).includes(normalize(tag.value));
+  if(tag.kind==='pattern') return matchesPatternText(poem.text,tag.value);
+  return false;
+}
+function matchesAnswerTag(answer,poem,tag){
+  // Explicit text/pattern tags must occur in the exact complete clause(s) the player entered,
+  // not merely somewhere else in the same poem.
+  const answerText=normalize(answer);
+  if(tag.kind==='character')return answerText.includes(normalize(tag.value));
+  if(tag.kind==='contains_text')return answerText.includes(normalize(tag.value));
+  if(tag.kind==='number')return NUMBER_RE.test(answer);
+  if(tag.kind==='pattern')return matchesPatternText(answer,tag.value);
+  return matchesTag(poem,tag);
+}
+function rebuildPoemIndexes(){
+  poetryWorks=poems.filter(p=>p.genre==='诗');
+  poemTagIndex=new Map();pairCountCache.clear();
+  for(const tag of tags){
+    const matched=new Set();
+    for(let i=0;i<poetryWorks.length;i++)if(matchesTag(poetryWorks[i],tag))matched.add(i);
+    poemTagIndex.set(tag.id,matched);
+  }
+  eligibleCandidateTags=tags.filter(t=>{const n=poemTagIndex.get(t.id)?.size||0;return n>=MIN_POOL&&n<=MAX_POOL;});
+}
+function eligibleIndices(tagIds){
+  const pools=tagIds.map(id=>poemTagIndex.get(id)).filter(Boolean);
+  if(!pools.length)return [];
+  pools.sort((a,b)=>a.size-b.size);
+  const smallest=pools[0];
+  if(pools.length===1)return [...smallest];
+  const out=[];
+  for(const idx of smallest){let ok=true;for(let i=1;i<pools.length;i++){if(!pools[i].has(idx)){ok=false;break}}if(ok)out.push(idx)}
+  return out;
+}
+function eligibleCount(tagIds){
+  if(tagIds.length===1)return poemTagIndex.get(tagIds[0])?.size||0;
+  const key=[...tagIds].sort().join('|');
+  if(pairCountCache.has(key))return pairCountCache.get(key);
+  const count=eligibleIndices(tagIds).length;pairCountCache.set(key,count);return count;
+}
+function eligibleFor(tagIds){return eligibleIndices(tagIds).map(i=>poetryWorks[i])}
+function hash(s){let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return h>>>0}
+function makeTaskSchedule(targetDate){
+  const signature=`${poetryWorks.length}:${tags.length}:${MIN_POOL}:${MAX_POOL}:${tags.map(t=>t.id).join(',')}`;
+  try{const saved=JSON.parse(localStorage.getItem(TASK_SCHEDULE_CACHE_KEY)||'null');if(saved?.signature===signature&&saved.tasks?.[targetDate])return saved.tasks[targetDate]}catch(e){}
+  const start=targetDate<START_DATE?targetDate:START_DATE;
+  let cursor=start,recentDayTags=[],task=null;const tasks={};
+  while(cursor<=targetDate){
+    const recentTags=recentDayTags.flat();
+    const candidates=eligibleCandidateTags.filter(t=>!recentTags.includes(t.id));
+    if(!candidates.length) throw new Error('可出题标签不足：请增加诗库或调整标签');
+    const seed=hash(cursor+'|shijian');
+    const primary=candidates[seed%candidates.length];
+    let chosen=[primary];
+    // Daily combinations must also stay within the poem-only 20–50 candidate range.
+    if(seed%3===1){
+      const secondaryOptions=candidates.filter(t=>t.id!==primary.id&&eligibleCount([primary.id,t.id])>=MIN_POOL&&eligibleCount([primary.id,t.id])<=MAX_POOL);
+      if(secondaryOptions.length){const second=secondaryOptions[hash(cursor+'|second')%secondaryOptions.length];chosen.push(second)}
+    }
+    const ids=chosen.map(t=>t.id);
+    task={date:cursor,tagIds:ids,tagLabels:chosen.map(t=>t.label),count:eligibleCount(ids)};
+    tasks[cursor]=task;
+    recentDayTags=[task.tagIds,...recentDayTags].slice(0,2);
+    cursor=addDays(cursor,1);
+  }
+  try{localStorage.setItem(TASK_SCHEDULE_CACHE_KEY,JSON.stringify({signature,tasks}))}catch(e){console.warn('每日题目缓存写入失败，仍可正常出题。',e)}
+  return task;
+}
+function getDailyTask(date){
+  const stored=state.daily[date];
+  if(stored&&Array.isArray(stored.tagIds)&&stored.tagIds.length){
+    const labels=stored.tagIds.map(id=>tags.find(t=>t.id===id)?.label).filter(Boolean);
+    const count=eligibleCount(stored.tagIds);
+    if((count>=MIN_POOL&&count<=MAX_POOL)||stored.solved||stored.referenceViewed)return {date,tagIds:stored.tagIds,tagLabels:labels,count};
+  }
+  const task=makeTaskSchedule(date);
+  if(!state.daily[date])state.daily[date]={tagIds:task.tagIds,tagLabels:task.tagLabels,attempts:0,solved:false};
+  else state.daily[date]={...state.daily[date],tagIds:task.tagIds,tagLabels:task.tagLabels,attempts:0,solved:false,referenceViewed:false};
+  saveState();return task;
+}
+function getActiveRoundState(date){
+  const day=state.daily[date];
+  if(!day)return null;
+  if(day.activeRoundId&&Array.isArray(day.memberRounds)){
+    const round=day.memberRounds.find(item=>item.roundId===day.activeRoundId);
+    if(round)return round;
+  }
+  return day;
+}
+function getActiveRoundIndex(date){
+  const day=state.daily[date];
+  if(!day?.activeRoundId||!Array.isArray(day.memberRounds))return 0;
+  const index=day.memberRounds.findIndex(item=>item.roundId===day.activeRoundId);
+  return index<0?0:index+1;
+}
+function getActiveTask(date){
+  const first=getDailyTask(date),active=getActiveRoundState(date);
+  if(!active||active===state.daily[date])return first;
+  const ids=active.tagIds||first.tagIds;
+  return {date,tagIds:ids,tagLabels:(active.tagLabels||ids.map(id=>tags.find(t=>t.id===id)?.label).filter(Boolean)),count:eligibleCount(ids)};
+}
+function createMemberTask(date,day){
+  const previous=[day.tagIds||[],...(day.memberRounds||[]).map(r=>r.tagIds||[])].filter(x=>x.length).map(x=>[...x].sort().join('|'));
+  const tried=new Set(previous);
+  for(let attempt=0;attempt<100;attempt++){
+    if(!eligibleCandidateTags.length)break;
+    const first=eligibleCandidateTags[Math.floor(Math.random()*eligibleCandidateTags.length)];
+    const chosen=[first];
+    if(Math.random()<0.38){
+      const seconds=eligibleCandidateTags.filter(t=>t.id!==first.id&&eligibleCount([first.id,t.id])>=MIN_POOL&&eligibleCount([first.id,t.id])<=MAX_POOL);
+      if(seconds.length)chosen.push(seconds[Math.floor(Math.random()*seconds.length)]);
+    }
+    const ids=chosen.map(t=>t.id),key=[...ids].sort().join('|'),count=eligibleCount(ids);
+    if(count>=MIN_POOL&&count<=MAX_POOL&&!tried.has(key))return {tagIds:ids,tagLabels:chosen.map(t=>t.label),count};
+  }
+  // All eligible task combinations are exhausted: keep the member entitlement unlimited,
+  // falling back to a valid single-tag prompt rather than blocking another round.
+  const fallback=eligibleCandidateTags[Math.floor(Math.random()*eligibleCandidateTags.length)];
+  if(fallback)return {tagIds:[fallback.id],tagLabels:[fallback.label],count:eligibleCount([fallback.id])};
+  return null;
+}
+function startNextMemberTask(){
+  if(membershipStatus!=='member')return;
+  const date=localISO(),day=state.daily[date],active=getActiveRoundState(date);
+  if(!day||!active||(!active.solved&&!active.referenceViewed))return;
+  const task=createMemberTask(date,day);
+  if(!task){showToast('当前没有可用题目，请稍后再试。');return}
+  const roundId=`${Date.now().toString(36)}-${Math.random().toString(36).slice(2,9)}`;
+  if(!Array.isArray(day.memberRounds))day.memberRounds=[];
+  day.memberRounds.push({roundId,...task,attempts:0,solved:false,referenceViewed:false,createdAt:new Date().toISOString()});
+  day.activeRoundId=roundId;
+  saveState();renderToday();
+  $('taskArea').scrollIntoView({behavior:'smooth',block:'nearest'});
+  $('answerInput').focus({preventScroll:true});
+  showToast('新题已准备好，继续挑战吧！');
+}
+function memberNextButtonMarkup(){
+  return membershipStatus==='member'?'<div class="actions member-next-wrap"><button class="primary member-next-btn" type="button" data-member-next>再来一题</button></div>':'';
+}
+function poemById(id){return poems.find(p=>p.id===id)}
+function getStreak(){let cur=localISO();if(!state.daily[cur]?.solved)cur=addDays(cur,-1);let n=0;while(state.daily[cur]?.solved){n++;cur=addDays(cur,-1)}return n}
+function updateStats(){$('statCollected').textContent=String(state.records.length);$('statStreak').textContent=String(getStreak())}
+function setView(which){const today=which==='today',target=$(today?'todayView':'collectionView'),current=$(today?'collectionView':'todayView');if(target.classList.contains('active'))return;const enterClass=today?'enter-from-left':'enter-from-right';current.classList.remove('active','enter-from-left','enter-from-right');target.classList.remove('enter-from-left','enter-from-right');target.classList.add('active',enterClass);$('navToday').classList.toggle('active',today);$('navCollection').classList.toggle('active',!today);if(!today)renderCollection();const clearViewAnimation=e=>{if(e.target===target){target.classList.remove(enterClass);target.removeEventListener('animationend',clearViewAnimation)}};target.addEventListener('animationend',clearViewAnimation)}
+function escapeHTML(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function answerFeedbackPulse(type){try{if(navigator.vibrate)navigator.vibrate(type==='success'?[35,35,65]:38)}catch(e){}if(type==='error'){const input=$('answerInput');input.classList.remove('input-shake');void input.offsetWidth;input.classList.add('input-shake');setTimeout(()=>input.classList.remove('input-shake'),320)}else{const result=$('completedArea').querySelector('.poem-result');if(result){result.classList.remove('answer-success');void result.offsetWidth;result.classList.add('answer-success')}}}
+function showFeedback(message,type){const el=$('feedback');el.textContent=message;el.className=`feedback show ${type}`}
+function clearFeedback(){const el=$('feedback');el.textContent='';el.className='feedback'}
+function poemMarkup(poem,record){const label=record.assisted?'✓ 参考答案已收录':'✓ 答对了 · 已收录';return `<div class="saved-label">${label}</div><h2 class="poem-title">${escapeHTML(poem.title)}</h2><div class="poem-author">${escapeHTML(poem.dynasty)} · ${escapeHTML(poem.author)}${poem.rhythm?' · '+escapeHTML(poem.rhythm):''}</div><p class="poem-text">${escapeHTML(poem.text)}</p><div class="poem-note">标签：${record.tagLabels.map(escapeHTML).join(' · ')}　·　收录日期：${escapeHTML(record.date)}</div>`}
+function finishTask(poem,submitted){const date=localISO(),daily=getActiveRoundState(date);const record={date,tagIds:todayTask.tagIds,tagLabels:todayTask.tagLabels,poemId:poem.id,submitted,attempts:daily.attempts||0,assisted:false,roundId:daily.roundId||null};daily.solved=true;daily.referenceViewed=false;daily.tagIds=todayTask.tagIds;daily.tagLabels=todayTask.tagLabels;daily.poemId=poem.id;daily.submitted=submitted;daily.assisted=false;state.records.push(record);saveState();render();answerFeedbackPulse('success');$('completedArea').scrollIntoView({behavior:'smooth',block:'nearest'});showToast('答对了！整首诗已收进诗笺。')}
+
+function tagPills(tagIds,labels){return (labels||[]).map((label,i)=>{const tag=(tagIds||[]).map(id=>tags.find(t=>t.id===id)).find(t=>t&&t.label===label)||tags.find(t=>t.label===label);const id=tag?tag.id:'';const cls=`tag ${i?'secondary-tag':''}`;if(!tag||!tag.description)return `<span class="${cls}">${escapeHTML(label)}</span>`;return `<button type="button" class="${cls} tag-trigger" data-tag-id="${escapeHTML(id)}" data-tag-label="${escapeHTML(label)}" aria-label="查看标签${escapeHTML(label)}的说明">${escapeHTML(label)}<span class="tag-help-mark" aria-hidden="true">ⓘ</span></button>`}).join('')}
+function showTagInfo(id,label){const tag=tags.find(t=>t.id===id)||tags.find(t=>t.label===label);$('tagDialogTitle').textContent=tag?tag.label:label||'标签说明';$('tagDialogKind').textContent=tag?`${tag.group||'标签'} · ${tag.kind==='theme'?'主题标签':tag.kind==='metadata'?'体裁与形式':tag.kind==='character'?'字词特征':tag.kind==='number'?'数字特征':tag.kind==='pattern'?'文本与句式特征':tag.kind==='dynasty_group'?'朝代范围':'朝代标签'}`:'标签';$('tagDialogDescription').textContent=tag?(tag.description||'此标签用于筛选符合条件的作品。'):'该标签来自旧版记录，当前版本已调整标签定义。';$('tagDialog').showModal()}
+function applyTheme(dark,save=true){document.body.classList.toggle('dark',!!dark);$('themeBtn').textContent=dark?'☀ 浅色模式':'☾ 深色模式';$('themeBtn').setAttribute('aria-label',dark?'切换浅色模式':'切换深色模式');document.querySelector('meta[name="theme-color"]').setAttribute('content',dark?'#17211d':'#253d35');if(save){try{localStorage.setItem(THEME_KEY,dark?'dark':'light')}catch(e){}}}
+function openFeedback(){ $('ticketStatus').textContent=''; $('contactDialog').showModal() }
+function submitFeedbackTicket(event){
+  event.preventDefault();
+  const type=$('feedbackType').value,description=$('feedbackDraft').value.trim();
+  if(description.length<5){$('ticketStatus').textContent='请再补充一些具体情况（至少 5 个字符）。';return}
+  let tickets=[];try{tickets=JSON.parse(localStorage.getItem(TICKET_STORAGE_KEY)||'[]');if(!Array.isArray(tickets))tickets=[]}catch(e){tickets=[]}
+  const ticketId='SJ-'+localISO().replaceAll('-','')+'-'+Date.now().toString(36).toUpperCase().slice(-5);
+  tickets.unshift({id:ticketId,type,description,createdAt:new Date().toISOString(),appVersion:APP_VERSION,status:'email_draft'});
+  tickets=tickets.slice(0,30);
+  try{localStorage.setItem(TICKET_STORAGE_KEY,JSON.stringify(tickets))}catch(e){console.warn('本机工单缓存不可用',e)}
+  const subject=`诗间反馈｜${type}｜${ticketId}`;
+  const body=`工单编号：${ticketId}\n反馈类型：${type}\n网站版本：${APP_VERSION}\n日期：${localISO()}\n\n反馈描述：\n${description}`;
+  const mailto=`mailto:support@shijianquizcom.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  $('ticketStatus').textContent=`已生成邮件草稿（编号：${ticketId}）。请在邮件客户端中检查内容并点击发送；如未自动打开，请发至 support@shijianquizcom.com。`;
+  $('feedbackDraft').value='';
+  showToast('已准备反馈邮件，请手动发送。');
+  window.location.href=mailto;
+}
+
+
+function renderToday(){
+  const date=localISO(),baseRecord=getDailyTask(date);
+  $('todayDate').textContent=dateLabel(date);
+  todayTask=getActiveTask(date);
+  todayRecord=getActiveRoundState(date);
+  const isMemberRound=getActiveRoundIndex(date)>0;
+  const readOnly=!!(todayRecord.solved||todayRecord.referenceViewed);
+  const mark=document.querySelector('.daily-mark');
+  if(mark)mark.textContent=isMemberRound?'✦ 会员连续挑战':'✦ 每天第一题相同';
+  $('taskArea').hidden=readOnly;$('completedArea').hidden=!readOnly;$('exhaustedArea').hidden=!!todayTask;
+  $('todayTags').innerHTML=tagPills(todayTask.tagIds,todayTask.tagLabels);
+  $('instruction').textContent=todayTask.tagLabels.length>1?'请写出一句同时符合以上全部标签的古典诗歌。':'请写出一句符合「'+todayTask.tagLabels[0]+'」的古典诗歌。';
+
+  if(todayRecord.referenceViewed){
+    const p=poemById(todayRecord.referencePoemId);
+    $('completedArea').innerHTML=(p?`<p class="instruction">这道题的参考答案如下，继续积累诗词吧。</p><div class="poem-result show"><div class="saved-label">参考答案 · 未收录</div><h2 class="poem-title">${escapeHTML(p.title)}</h2><div class="poem-author">${escapeHTML(p.dynasty)} · ${escapeHTML(p.author)}${p.rhythm?' · '+escapeHTML(p.rhythm):''}</div><p class="poem-text">${escapeHTML(p.text)}</p><div class="poem-note">这首作品仅供参考，不会收录到“我的诗笺”。</div></div>`:'参考作品暂时无法在本地诗库中找到。')+memberNextButtonMarkup();
+    return;
+  }
+  if(todayRecord.solved){
+    const p=poemById(todayRecord.poemId);
+    $('completedArea').innerHTML=(p?`<p class="instruction">${isMemberRound?'本题完成，继续积累下一首：':'今日共同首题完成，今天收获了这一首：'}</p><div class="poem-result show">${poemMarkup(p,todayRecord)}<div class="poem-note">你的答案：${escapeHTML(todayRecord.submitted||'')}</div></div>`:'答题记录无法在诗库中找到对应作品。')+memberNextButtonMarkup();
+    return;
+  }
+  $('answerInput').value='';$('referenceActions').hidden=(todayRecord.attempts||0)<3;clearFeedback();$('poemResult').className='poem-result';$('poemResult').innerHTML='';
+}
+function answerIsCompleteClauseSequence(answer,poem){const key=normalize(answer);const clauses=String(poem.text||'').split(/[，。！？；：\n]/).map(part=>normalize(part)).filter(Boolean);for(let i=0;i<clauses.length;i++){let phrase='';for(let j=i;j<clauses.length;j++){phrase+=clauses[j];if(phrase===key)return true;if(phrase.length>key.length)break}}return false}
+function recordFailedAttempt(message){const daily=getActiveRoundState(localISO());daily.attempts=(daily.attempts||0)+1;saveState();$('referenceActions').hidden=daily.attempts<3;answerFeedbackPulse('error');showFeedback(message,'error')}
+function submitAnswer(e){if(e)e.preventDefault();const daily=getActiveRoundState(localISO());if(daily.solved||daily.referenceViewed)return;const raw=$('answerInput').value.trim(),key=normalize(raw);if(!key){answerFeedbackPulse('error');showFeedback('先写下一句你记得的诗句吧。','error');return}
+  const selectedTags=todayTask.tagIds.map(id=>tags.find(t=>t.id===id)).filter(Boolean);const phraseMatches=poetryWorks.filter(p=>answerIsCompleteClauseSequence(raw,p));const matches=phraseMatches.filter(p=>selectedTags.every(t=>matchesAnswerTag(raw,p,t)));
+  if(!matches.length){
+    if(!phraseMatches.length){recordFailedAttempt('没有找到题库中的完整诗句或连续半句。请检查原文，并写出完整的一句或连续半句。');return}
+    const diagnoses=phraseMatches.map(p=>({poem:p,unmet:selectedTags.filter(t=>!matchesAnswerTag(raw,p,t))})).sort((a,b)=>a.unmet.length-b.unmet.length);
+    const best=diagnoses[0];
+    if(best&&best.unmet.length){recordFailedAttempt(best.unmet.map(t=>`不符合“${t.label}”标签`).join('；')+'。请换一句同时满足当天标签的诗句。');return}
+    recordFailedAttempt('这句诗虽然找到了原文，但无法与当天所有标签匹配。请确认输入的是原文中的连续完整诗句或半句。');return
+  }
+  const poem=matches.sort((a,b)=>a.text.length-b.text.length)[0];finishTask(poem,raw);return;
+}
+function openReferenceConfirmation(){const daily=getActiveRoundState(localISO());if(daily.solved||daily.referenceViewed)return;if((daily.attempts||0)<3)return;$('referenceConfirmDialog').showModal()}
+function showReference(){const date=localISO(),daily=getActiveRoundState(date);if(daily.solved||daily.referenceViewed)return;const eligible=eligibleFor(todayTask.tagIds);if(!eligible.length){showToast('当前标签没有可用参考答案，请检查诗库。');return}const seed=hash(date+'|'+(daily.roundId||'daily')+'|reference');const poem=eligible[seed%eligible.length];daily.referenceViewed=true;daily.referencePoemId=poem.id;daily.tagIds=todayTask.tagIds;daily.tagLabels=todayTask.tagLabels;saveState();render();$('completedArea').scrollIntoView({behavior:'smooth',block:'nearest'});showToast('参考答案已展示。')}
+function renderCollection(){const records=[...state.records].sort((a,b)=>b.date.localeCompare(a.date));$('collectionCount').textContent=`共 ${records.length} 次收录`;if(!records.length){$('collectionList').innerHTML='<div class="entry empty"><div class="symbol">✧</div>这里还空着。<br>完成今天的主题挑战，第一首诗就会在这里等你。</div>';return} $('collectionList').innerHTML=records.map(r=>{const p=poemById(r.poemId);if(!p)return '';return `<article class="entry"><div class="entry-head"><span class="entry-date">${escapeHTML(dateLabel(r.date))}</span></div><h3>${escapeHTML(p.title)}</h3><div class="entry-meta">${escapeHTML(p.dynasty)} · ${escapeHTML(p.author)}${p.rhythm?' · '+escapeHTML(p.rhythm):''}</div><p class="entry-poem">${escapeHTML(p.text)}</p></article>`}).join('')}
+function render(){updateStats();renderToday()}
+function showToast(msg){const el=$('toast');el.textContent=msg;el.classList.add('show');clearTimeout(showToast.timer);showToast.timer=setTimeout(()=>el.classList.remove('show'),2600)}
+function exportCollection(){if(!state.records.length){showToast('还没有可以导出的诗笺。');return}const content=['诗间 · 我的诗笺','',...state.records.slice().sort((a,b)=>a.date.localeCompare(b.date)).flatMap(r=>{const p=poemById(r.poemId);return p?[`${r.date} 主题：${(r.tagLabels||[]).join('、')}`,`${p.title}｜${p.dynasty}·${p.author}`,p.text,`我的输入：${r.submitted||'（参考答案）'}`,'']:[]})].join('\n');const blob=new Blob(['\ufeff'+content],{type:'text/plain;charset=utf-8'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='诗间-我的诗笺.txt';a.click();URL.revokeObjectURL(url)}
+
+function getVisitorId(){
+  try{let id=localStorage.getItem(VISITOR_STORAGE_KEY);if(!id){id=crypto.randomUUID();localStorage.setItem(VISITOR_STORAGE_KEY,id)}return id}catch(e){return crypto.randomUUID()}
+}
+async function recordAnalytics(){
+  if(analyticsSent||!supabaseClient)return;analyticsSent=true;
+  const visitorId=getVisitorId(),date=localISO(),dailyKey=VISITOR_DAILY_KEY+'_'+date;
+  const base={visitor_id:visitorId,user_id:authSession?.user?.id||null,page_path:location.pathname||'/'};
+  const events=[{...base,event_name:'page_view'}];
+  try{if(localStorage.getItem(dailyKey)!=='1'){events.push({...base,event_name:'daily_active'});localStorage.setItem(dailyKey,'1')}}catch(e){}
+  const {error}=await supabaseClient.from('site_analytics').insert(events);if(error){analyticsSent=false;console.warn('匿名访问统计写入失败',error)}
+}
+
+function authRedirectUrl(){return window.location.origin+window.location.pathname}
+async function signInWithGoogle(){if(!supabaseClient){showAuthMessage('账号服务尚未连接，请检查网络后刷新页面。',true);return}const button=$('authGoogleBtn');button.disabled=true;try{const {error}=await supabaseClient.auth.signInWithOAuth({provider:'google',options:{redirectTo:authRedirectUrl()}});if(error)throw error}catch(e){const detail=String(e.message||e.error_description||'');const hint=/missing OAuth secret|unsupported provider/i.test(detail)?'请到 Supabase → Authentication → Sign In / Providers → Google，填入 Google Cloud「Web application」客户端对应的 Client Secret 并保存。此密钥只放在 Supabase 控制台，不要写入网页。':'请检查 Supabase Google Provider 是否已启用，以及 Client ID / Client Secret 是否保存正确。';showAuthMessage('Google 登录暂不可用：'+detail+'。'+hint,true);button.disabled=false}}
+
+function clearCollection(){if(!state.records.length){showToast('目前没有记录需要清空。');return}if(!confirm('确定清空这台设备上的全部答题和诗笺记录吗？清空后无法恢复。'))return;state={daily:{},records:[],_migrated:true};saveState();render();renderCollection();showToast('本机记录已清空。')}
+
+function updateAuthUI(session){
+  const signed=!!session?.user;
+  $('accountBtn').textContent=signed?'已登录':'邮箱登录';
+  $('accountBtn').classList.toggle('member-account',signed&&membershipStatus==='member');
+  $('authFormPanel').hidden=signed||authRecoveryMode;
+  $('authAccountPanel').hidden=!signed||authRecoveryMode;
+  $('authRecoveryPanel').hidden=!authRecoveryMode;
+  $('authAccountEmail').textContent=signed?(session.user.email||'已登录账号'):'';
+  $('accountMembershipStatus').textContent=membershipStatus==='member'?'会员':'普通用户';
+  $('accountMembershipStatus').style.color=membershipStatus==='member'?'#b28a35':'';
+  if(signed&&$('accountSyncStatus')&&!activeUserId)$('accountSyncStatus').textContent='正在准备同步账号数据……';
+}
+function showAuthMessage(message,isError=false){const el=$('authMessage');el.textContent=message;el.className=`auth-message show${isError?' error':''}`}
+async function openAccountDialog(){
+  $('authMessage').className='auth-message';
+  $('accountDialog').showModal();
+  if(!supabaseClient){
+    showAuthMessage('正在连接账号服务……');
+    try{await initSupabase();$('authMessage').className='auth-message';updateAuthUI(authSession);}
+    catch(e){showAuthMessage('账号服务暂不可用，请检查网络连接后重试。',true);}
+  }else{updateAuthUI(authSession);if(activeUserId){try{await refreshMembershipStatus()}catch(e){console.warn(e)}}}
+}
+async function signUpEmail(){
+  if(!supabaseClient){showAuthMessage('账号服务暂不可用，请检查网络连接。',true);return}
+  const email=$('authEmail').value.trim(),password=$('authPassword').value;
+  if(!email||password.length<8){showAuthMessage('请填写有效邮箱，密码至少 8 位。',true);return}
+  $('authSignUpBtn').disabled=true;
+  try{const {data,error}=await supabaseClient.auth.signUp({email,password,options:{emailRedirectTo:authRedirectUrl()}});if(error)throw error;
+    if(data.session)showAuthMessage('注册成功，已自动登录。');
+    else showAuthMessage('注册申请已提交。请查收验证邮件并点击确认链接；若未收到，需检查 Supabase 邮件发送限制或 SMTP 设置。');
+  }catch(e){showAuthMessage(e.message||'注册失败，请稍后重试。',true)}finally{$('authSignUpBtn').disabled=false}
+}
+async function signInEmail(){
+  if(!supabaseClient){showAuthMessage('账号服务暂不可用，请检查网络连接。',true);return}
+  const email=$('authEmail').value.trim(),password=$('authPassword').value;
+  if(!email||!password){showAuthMessage('请输入邮箱和密码。',true);return}
+  $('authSignInBtn').disabled=true;
+  try{const {error}=await supabaseClient.auth.signInWithPassword({email,password});if(error)throw error;showAuthMessage('登录成功。')}
+  catch(e){showAuthMessage(e.message||'登录失败，请检查邮箱和密码。',true)}finally{$('authSignInBtn').disabled=false}
+}
+async function resetEmailPassword(){
+  if(!supabaseClient){showAuthMessage('账号服务暂不可用，请检查网络连接。',true);return}
+  const email=$('authEmail').value.trim();if(!email){showAuthMessage('请先填写注册邮箱。',true);return}
+  try{const {error}=await supabaseClient.auth.resetPasswordForEmail(email,{redirectTo:authRedirectUrl()});if(error)throw error;showAuthMessage('如果该邮箱已注册，系统会发送密码重置邮件。')}
+  catch(e){showAuthMessage(e.message||'暂时无法发送重置邮件。',true)}
+}
+async function signOutEmail(){if(!supabaseClient)return;const {error}=await supabaseClient.auth.signOut();if(error)showAuthMessage(error.message,true);else{authRecoveryMode=false;showAuthMessage('已退出登录。')}}
+async function updateEmailPassword(){if(!supabaseClient)return;const password=$('authNewPassword').value;if(password.length<8){showAuthMessage('新密码至少需要 8 位。',true);return}const {error}=await supabaseClient.auth.updateUser({password});if(error)showAuthMessage(error.message,true);else{authRecoveryMode=false;updateAuthUI(authSession);showAuthMessage('密码已更新。')}}
+
+$('answerForm').addEventListener('submit',submitAnswer);$('answerInput').addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing&&e.keyCode!==229){e.preventDefault();$('answerForm').requestSubmit()}});$('referenceBtn').addEventListener('click',openReferenceConfirmation);$('cancelReferenceBtn').addEventListener('click',()=>$('referenceConfirmDialog').close());$('confirmReferenceBtn').addEventListener('click',()=>{$('referenceConfirmDialog').close();showReference()});$('navToday').addEventListener('click',()=>setView('today'));$('navCollection').addEventListener('click',()=>setView('collection'));$('exportBtn').addEventListener('click',exportCollection);$('clearBtn').addEventListener('click',clearCollection);
+$('themeBtn').addEventListener('click',()=>applyTheme(!document.body.classList.contains('dark')));$('feedbackTicketForm').addEventListener('submit',submitFeedbackTicket);$('sponsorBtn').addEventListener('click',()=>$('sponsorDialog').showModal());$('accountBtn').addEventListener('click',openAccountDialog);$('authSignInBtn').addEventListener('click',signInEmail);$('authSignUpBtn').addEventListener('click',signUpEmail);$('authResetBtn').addEventListener('click',resetEmailPassword);$('authSignOutBtn').addEventListener('click',signOutEmail);$('authUpdatePasswordBtn').addEventListener('click',updateEmailPassword);$('authGoogleBtn').addEventListener('click',signInWithGoogle);$('feedbackBtn').addEventListener('click',openFeedback);document.addEventListener('click',e=>{const next=e.target.closest('[data-member-next]');if(next){startNextMemberTask();return}const b=e.target.closest('.tag-trigger');if(b)showTagInfo(b.dataset.tagId,b.dataset.tagLabel);const closer=e.target.closest('[data-close-dialog]');if(closer){const d=$(closer.dataset.closeDialog);if(d&&d.open)d.close()}});['tagDialog','contactDialog','sponsorDialog','accountDialog','referenceConfirmDialog'].forEach(id=>$(id).addEventListener('click',e=>{if(e.target===$(id))$(id).close()}));
+(async()=>{try{
+  let savedTheme='light';try{savedTheme=localStorage.getItem(THEME_KEY)||'light'}catch(storageError){}
+  applyTheme(savedTheme==='dark',false);
+  await loadData();loadState();render();updateLocalClock();setInterval(updateLocalClock,30000);
+  // 账号、云端诗笺与匿名统计均在首屏渲染后后台初始化，不阻塞答题。
+  (async()=>{try{await initSupabase();await activateAccountSession(authSession);await recordAnalytics();if(poems.length<600){await loadCloudCatalog();render();}}catch(e){console.warn('云端账号/诗库服务暂不可用；继续使用本地记录。',e);}})();
+}catch(e){console.error(e);document.querySelector('main').innerHTML=`<div class="panel"><h2>诗库没有加载成功</h2><p>请不要直接双击 index.html。请在解压目录运行「启动诗间」脚本，或按 README 使用本地服务器打开。</p><p>错误信息：${escapeHTML(e.message)}</p></div>`}})();
+</script>
+</body></html>

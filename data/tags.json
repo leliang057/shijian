@@ -1,0 +1,596 @@
+{
+  "version": 13,
+  "description": "诗间标签定义。每日题目候选池只统计体裁为“诗”的作品；单标签与组合标签候选数须在 20 至 50 首之间。主题标签以保守人工标注为主；字词与文本特征标签在答题时还必须出现在用户输入的完整诗句/半句中。",
+  "min_answerable_poems": 20,
+  "tags": [
+    {
+      "id": "theme_0",
+      "label": "冬天",
+      "kind": "theme",
+      "value": "冬天",
+      "group": "主题",
+      "description": "描写冬季、严寒、结冰、冬日雪景，或明确出现冬令时节。单有“冷”字但没有冬季语境，不一定算。"
+    },
+    {
+      "id": "theme_1",
+      "label": "友情",
+      "kind": "theme",
+      "value": "友情",
+      "group": "主题",
+      "description": "朋友间的相知、相聚、酬答、怀念与劝慰；送别诗只有在友情关系明确时才标此项。"
+    },
+    {
+      "id": "theme_2",
+      "label": "夏天",
+      "kind": "theme",
+      "value": "夏天",
+      "group": "主题",
+      "description": "明确写夏日、暑热、初夏、盛夏或夏季景物；只出现“荷”不自动等于夏天。"
+    },
+    {
+      "id": "theme_3",
+      "label": "孤独",
+      "kind": "theme",
+      "value": "孤独",
+      "group": "主题",
+      "description": "突出独处、无人相伴、孤身远行或内心孤寂；不把一切忧愁诗都归入此项。"
+    },
+    {
+      "id": "theme_4",
+      "label": "山水",
+      "kind": "theme",
+      "value": "山水",
+      "group": "主题",
+      "description": "以山、江、河、湖、溪、海、瀑布等自然地貌或水景为重要描写对象。"
+    },
+    {
+      "id": "theme_5",
+      "label": "志向",
+      "kind": "theme",
+      "value": "志向",
+      "group": "主题",
+      "description": "表达理想、抱负、坚持、建功立业或自我砥砺；单纯叙景不算。"
+    },
+    {
+      "id": "theme_6",
+      "label": "忧愁",
+      "kind": "theme",
+      "value": "忧愁",
+      "group": "主题",
+      "description": "作品核心情绪是愁苦、失意、伤感、忧虑或悲凉；与具体“思念”标签可同时出现。"
+    },
+    {
+      "id": "theme_7",
+      "label": "怀古",
+      "kind": "theme",
+      "value": "怀古",
+      "group": "主题",
+      "description": "追忆历史人物、古代事件、旧都遗迹或兴亡往事，常带有今昔对照。"
+    },
+    {
+      "id": "theme_8",
+      "label": "思乡",
+      "kind": "theme",
+      "value": "思乡",
+      "group": "主题",
+      "description": "想念故乡、家园、家人，或因羁旅而产生归乡之情。"
+    },
+    {
+      "id": "theme_9",
+      "label": "思念",
+      "kind": "theme",
+      "value": "思念",
+      "group": "主题",
+      "description": "思念某个人或某段关系，可以是亲友、恋人、故人；不限定爱情。"
+    },
+    {
+      "id": "theme_10",
+      "label": "战争",
+      "kind": "theme",
+      "value": "战争",
+      "group": "主题",
+      "description": "直接描写战争、军旅、征战、战乱或战争造成的社会与个人处境。"
+    },
+    {
+      "id": "theme_11",
+      "label": "春天",
+      "kind": "theme",
+      "value": "春天",
+      "group": "主题",
+      "description": "明确写春日、春风、春雨、春花、春草或春季时令。"
+    },
+    {
+      "id": "theme_12",
+      "label": "月亮",
+      "kind": "theme",
+      "value": "月亮",
+      "group": "主题",
+      "description": "月、明月、月色、月光等是重要意象；若仅在背景中一笔带过，不一定标注。"
+    },
+    {
+      "id": "theme_13",
+      "label": "柳树",
+      "kind": "theme",
+      "value": "柳树",
+      "group": "主题",
+      "description": "正文明确写柳、杨柳、柳絮、柳枝等；常与春景、送别相连。"
+    },
+    {
+      "id": "theme_14",
+      "label": "爱国",
+      "kind": "theme",
+      "value": "爱国",
+      "group": "主题",
+      "description": "表达对国家、故土、山河的深切关怀，或忧国、报国、守土之情。"
+    },
+    {
+      "id": "theme_15",
+      "label": "爱情",
+      "kind": "theme",
+      "value": "爱情",
+      "group": "主题",
+      "description": "恋爱、相恋、婚姻、夫妻情感或男女相思；普通朋友思念不自动归入。"
+    },
+    {
+      "id": "theme_16",
+      "label": "生活",
+      "kind": "theme",
+      "value": "生活",
+      "group": "主题",
+      "description": "写日常起居、饮食、劳作、读书、闲居、游赏、邻里等具体生活场景。它不是“所有与人生有关”的泛标签。"
+    },
+    {
+      "id": "theme_17",
+      "label": "田园",
+      "kind": "theme",
+      "value": "田园",
+      "group": "主题",
+      "description": "描写乡村、农事、田地、桑麻、村舍、牧养或归隐乡居。"
+    },
+    {
+      "id": "theme_18",
+      "label": "离别",
+      "kind": "theme",
+      "value": "离别",
+      "group": "主题",
+      "description": "作品明确表现分别后的不舍、离去、远行或分离之痛；与“送别”有所交叉。"
+    },
+    {
+      "id": "theme_19",
+      "label": "秋天",
+      "kind": "theme",
+      "value": "秋天",
+      "group": "主题",
+      "description": "明确出现秋季、秋风、秋色、秋叶、秋霜等秋令景物或时节。"
+    },
+    {
+      "id": "theme_20",
+      "label": "花草",
+      "kind": "theme",
+      "value": "花草",
+      "group": "主题",
+      "description": "以花、草、树木、竹、梅、菊、荷等植物为重要描写对象。"
+    },
+    {
+      "id": "theme_21",
+      "label": "边塞",
+      "kind": "theme",
+      "value": "边塞",
+      "group": "主题",
+      "description": "以边关、塞外、关山、边地军营、戍守生活或边疆景象为背景。"
+    },
+    {
+      "id": "theme_22",
+      "label": "送别",
+      "kind": "theme",
+      "value": "送别",
+      "group": "主题",
+      "description": "写为友人或亲人送行、临别赠言、送别场景；“离别”更强调分开后的情绪。"
+    },
+    {
+      "id": "theme_23",
+      "label": "雨",
+      "kind": "theme",
+      "value": "雨",
+      "group": "主题",
+      "description": "正文明确出现雨、细雨、夜雨、风雨、暮雨等雨景或雨声。只写乌云、阴天不算。"
+    },
+    {
+      "id": "meta_27",
+      "label": "五言",
+      "kind": "metadata",
+      "value": "meter=五言",
+      "group": "体裁与形式",
+      "description": "诗句以每句五个汉字为主。这里看的是每句字数，不是整首有五句；词、曲不列入。"
+    },
+    {
+      "id": "meta_28",
+      "label": "七言",
+      "kind": "metadata",
+      "value": "meter=七言",
+      "group": "体裁与形式",
+      "description": "诗句以每句七个汉字为主。这里看的是每句字数，不是整首有七句；词、曲不列入。"
+    },
+    {
+      "id": "meta_29",
+      "label": "绝句",
+      "kind": "metadata",
+      "value": "form=绝句",
+      "group": "体裁与形式",
+      "description": "通常指四句的近体诗，常见五言绝句和七言绝句。诗库按作品体裁与句数标注，不是所有四句诗都必然是绝句。"
+    },
+    {
+      "id": "meta_30",
+      "label": "豪放",
+      "kind": "metadata",
+      "value": "style=豪放",
+      "group": "体裁与形式",
+      "description": "一种较开阔、奔放、有气势的词风，常写家国、历史、壮志或阔大景象；属于文学风格判断，不是硬性分类。"
+    },
+    {
+      "id": "meta_31",
+      "label": "婉约",
+      "kind": "metadata",
+      "value": "style=婉约",
+      "group": "体裁与形式",
+      "description": "一种较细腻、含蓄、委婉的词风，常写情思、离愁和个人感受；属于文学风格判断，不是硬性分类。"
+    },
+    {
+      "id": "dyn_32",
+      "label": "元朝",
+      "kind": "dynasty",
+      "value": "元",
+      "group": "朝代",
+      "description": ""
+    },
+    {
+      "id": "dyn_33",
+      "label": "南唐朝",
+      "kind": "dynasty",
+      "value": "南唐",
+      "group": "朝代",
+      "description": ""
+    },
+    {
+      "id": "dyn_34",
+      "label": "唐朝",
+      "kind": "dynasty",
+      "value": "唐",
+      "group": "朝代",
+      "description": ""
+    },
+    {
+      "id": "dyn_35",
+      "label": "宋朝",
+      "kind": "dynasty",
+      "value": "宋",
+      "group": "朝代",
+      "description": ""
+    },
+    {
+      "id": "dyn_36",
+      "label": "明朝",
+      "kind": "dynasty",
+      "value": "明",
+      "group": "朝代",
+      "description": ""
+    },
+    {
+      "id": "dyn_37",
+      "label": "汉朝",
+      "kind": "dynasty",
+      "value": "汉",
+      "group": "朝代",
+      "description": ""
+    },
+    {
+      "id": "dyn_38",
+      "label": "清朝",
+      "kind": "dynasty",
+      "value": "清",
+      "group": "朝代",
+      "description": ""
+    },
+    {
+      "id": "dyn_southnorth",
+      "label": "南北朝",
+      "kind": "dynasty_group",
+      "value": "南朝|北朝",
+      "group": "朝代",
+      "description": ""
+    },
+    {
+      "id": "char_月",
+      "label": "含「月」字",
+      "kind": "character",
+      "value": "月",
+      "group": "字词特征",
+      "description": "正文中至少出现一个汉字“月”；只检查正文，不检查标题与作者。 答题时必须把含有这个字的完整诗句或完整半句输入；如果这个字只出现在同一首作品的其他句中，不算符合。"
+    },
+    {
+      "id": "char_花",
+      "label": "含「花」字",
+      "kind": "character",
+      "value": "花",
+      "group": "字词特征",
+      "description": "正文中至少出现一个汉字“花”；只检查正文。 答题时必须把含有这个字的完整诗句或完整半句输入；如果这个字只出现在同一首作品的其他句中，不算符合。"
+    },
+    {
+      "id": "char_雪",
+      "label": "含「雪」字",
+      "kind": "character",
+      "value": "雪",
+      "group": "字词特征",
+      "description": "正文中至少出现一个汉字“雪”；只检查正文。 答题时必须把含有这个字的完整诗句或完整半句输入；如果这个字只出现在同一首作品的其他句中，不算符合。"
+    },
+    {
+      "id": "char_雨",
+      "label": "含「雨」字",
+      "kind": "character",
+      "value": "雨",
+      "group": "字词特征",
+      "description": "正文中至少出现一个汉字“雨”；只检查正文。 答题时必须把含有这个字的完整诗句或完整半句输入；如果这个字只出现在同一首作品的其他句中，不算符合。"
+    },
+    {
+      "id": "char_风",
+      "label": "含「风」字",
+      "kind": "character",
+      "value": "风",
+      "group": "字词特征",
+      "description": "正文中至少出现一个汉字“风”；只检查正文。 答题时必须把含有这个字的完整诗句或完整半句输入；如果这个字只出现在同一首作品的其他句中，不算符合。"
+    },
+    {
+      "id": "char_山",
+      "label": "含「山」字",
+      "kind": "character",
+      "value": "山",
+      "group": "字词特征",
+      "description": "正文中至少出现一个汉字“山”；只检查正文。 答题时必须把含有这个字的完整诗句或完整半句输入；如果这个字只出现在同一首作品的其他句中，不算符合。"
+    },
+    {
+      "id": "char_水",
+      "label": "含「水」字",
+      "kind": "character",
+      "value": "水",
+      "group": "字词特征",
+      "description": "正文中至少出现一个汉字“水”；只检查正文。 答题时必须把含有这个字的完整诗句或完整半句输入；如果这个字只出现在同一首作品的其他句中，不算符合。"
+    },
+    {
+      "id": "char_柳",
+      "label": "含「柳」字",
+      "kind": "character",
+      "value": "柳",
+      "group": "字词特征",
+      "description": "正文中至少出现一个汉字“柳”；只检查正文。 答题时必须把含有这个字的完整诗句或完整半句输入；如果这个字只出现在同一首作品的其他句中，不算符合。"
+    },
+    {
+      "id": "char_酒",
+      "label": "含「酒」字",
+      "kind": "character",
+      "value": "酒",
+      "group": "字词特征",
+      "description": "正文中至少出现一个汉字“酒”；只检查正文。 答题时必须把含有这个字的完整诗句或完整半句输入；如果这个字只出现在同一首作品的其他句中，不算符合。"
+    },
+    {
+      "id": "char_春",
+      "label": "含「春」字",
+      "kind": "character",
+      "value": "春",
+      "group": "字词特征",
+      "description": "正文中至少出现一个汉字“春”；只检查正文。 答题时必须把含有这个字的完整诗句或完整半句输入；如果这个字只出现在同一首作品的其他句中，不算符合。"
+    },
+    {
+      "id": "char_秋",
+      "label": "含「秋」字",
+      "kind": "character",
+      "value": "秋",
+      "group": "字词特征",
+      "description": "正文中至少出现一个汉字“秋”；只检查正文。 答题时必须把含有这个字的完整诗句或完整半句输入；如果这个字只出现在同一首作品的其他句中，不算符合。"
+    },
+    {
+      "id": "char_云",
+      "label": "含「云」字",
+      "kind": "character",
+      "value": "云",
+      "group": "字词特征",
+      "description": "正文中至少出现一个汉字“云”；只检查正文。 答题时必须把含有这个字的完整诗句或完整半句输入；如果这个字只出现在同一首作品的其他句中，不算符合。"
+    },
+    {
+      "id": "char_江",
+      "label": "含「江」字",
+      "kind": "character",
+      "value": "江",
+      "group": "字词特征",
+      "description": "正文中至少出现一个汉字“江”；只检查正文。 答题时必须把含有这个字的完整诗句或完整半句输入；如果这个字只出现在同一首作品的其他句中，不算符合。"
+    },
+    {
+      "id": "char_鸟",
+      "label": "含「鸟」字",
+      "kind": "character",
+      "value": "鸟",
+      "group": "字词特征",
+      "description": "正文中至少出现一个汉字“鸟”；只检查正文。 答题时必须把含有这个字的完整诗句或完整半句输入；如果这个字只出现在同一首作品的其他句中，不算符合。"
+    },
+    {
+      "id": "char_梅",
+      "label": "含「梅」字",
+      "kind": "character",
+      "value": "梅",
+      "group": "字词特征",
+      "description": "正文中至少出现一个汉字“梅”；只检查正文。 答题时必须把含有这个字的完整诗句或完整半句输入；如果这个字只出现在同一首作品的其他句中，不算符合。"
+    },
+    {
+      "id": "char_竹",
+      "label": "含「竹」字",
+      "kind": "character",
+      "value": "竹",
+      "group": "字词特征",
+      "description": "正文中至少出现一个汉字“竹”；只检查正文。 答题时必须把含有这个字的完整诗句或完整半句输入；如果这个字只出现在同一首作品的其他句中，不算符合。"
+    },
+    {
+      "id": "char_松",
+      "label": "含「松」字",
+      "kind": "character",
+      "value": "松",
+      "group": "字词特征",
+      "description": "正文中至少出现一个汉字“松”；只检查正文。 答题时必须把含有这个字的完整诗句或完整半句输入；如果这个字只出现在同一首作品的其他句中，不算符合。"
+    },
+    {
+      "id": "char_梦",
+      "label": "含「梦」字",
+      "kind": "character",
+      "value": "梦",
+      "group": "字词特征",
+      "description": "正文中至少出现一个汉字“梦”；只检查正文。 答题时必须把含有这个字的完整诗句或完整半句输入；如果这个字只出现在同一首作品的其他句中，不算符合。"
+    },
+    {
+      "id": "char_马",
+      "label": "含「马」字",
+      "kind": "character",
+      "value": "马",
+      "group": "字词特征",
+      "description": "正文中至少出现一个汉字“马”；只检查正文。 答题时必须把含有这个字的完整诗句或完整半句输入；如果这个字只出现在同一首作品的其他句中，不算符合。"
+    },
+    {
+      "id": "char_雁",
+      "label": "含「雁」字",
+      "kind": "character",
+      "value": "雁",
+      "group": "字词特征",
+      "description": "正文中至少出现一个汉字“雁”；只检查正文。 答题时必须把含有这个字的完整诗句或完整半句输入；如果这个字只出现在同一首作品的其他句中，不算符合。"
+    },
+    {
+      "id": "number_any",
+      "label": "包含数字",
+      "kind": "number",
+      "value": "*",
+      "group": "字词特征",
+      "description": "正文中至少出现一个中文数字或阿拉伯数字，例如“一”“十”“三百”“2026”；只检查正文。 答题时输入的完整诗句或完整半句本身也必须含有数字；数字只出现在作品其他句中不算。"
+    },
+    {
+      "id": "meta_lushi",
+      "label": "律诗",
+      "kind": "metadata",
+      "value": "form=律诗",
+      "group": "体裁与形式",
+      "description": "近体诗的一种，通常八句，讲究平仄、对仗和押韵；五言、七言律诗最常见。题库按常见结构初步标注。"
+    },
+    {
+      "id": "theme_snow",
+      "label": "雪",
+      "kind": "theme",
+      "value": "雪",
+      "group": "主题",
+      "description": "正文明确出现雪、飞雪、积雪、雪霜或雪景。只写寒冷、白色而没有雪意象不算。"
+    },
+    {
+      "id": "dyn_pre_qin",
+      "label": "先秦",
+      "kind": "dynasty",
+      "value": "先秦",
+      "group": "朝代",
+      "description": ""
+    },
+    {
+      "id": "dyn_jin",
+      "label": "晋朝",
+      "kind": "dynasty",
+      "value": "晋",
+      "group": "朝代",
+      "description": ""
+    },
+    {
+      "id": "pattern_color",
+      "label": "包含颜色",
+      "kind": "pattern",
+      "value": "color",
+      "group": "字词特征",
+      "description": "作品正文中明确出现常见颜色字，如红、赤、朱、绿、翠、青、蓝、碧、白、黑、黄、金、紫、银等。颜色字可能用于借代或意象，不要求整句专门描写颜色。 答题时所输入的完整诗句或完整半句本身必须出现对应特征，不能只在作品其他句中出现。"
+    },
+    {
+      "id": "pattern_animal",
+      "label": "包含动物",
+      "kind": "pattern",
+      "value": "animal",
+      "group": "字词特征",
+      "description": "正文中出现明确的动物名称或常见动物意象，如马、牛、鸟、鹤、雁、燕、鱼、鹿、虎、蝉、蝶、蜂、猿等。龙、凤等传统神兽也计入。 答题时所输入的完整诗句或完整半句本身必须出现对应特征，不能只在作品其他句中出现。"
+    },
+    {
+      "id": "pattern_question",
+      "label": "问句",
+      "kind": "pattern",
+      "value": "question",
+      "group": "句式特征",
+      "description": "正文含问号，或出现较明确的疑问表达，如何处、何时、谁、几时、安得、岂、怎等。古诗中的反问也计入。 答题时所输入的完整诗句或完整半句本身必须出现对应特征，不能只在作品其他句中出现。"
+    },
+    {
+      "id": "pattern_exclamation",
+      "label": "感叹句",
+      "kind": "pattern",
+      "value": "exclamation",
+      "group": "句式特征",
+      "description": "正文含感叹号，或出现较明确的感叹语气词、感叹格式，如呜呼、嗟夫、哀哉、壮哉、噫、一何、何其等。个别古文语气词可能有多种用法。 答题时所输入的完整诗句或完整半句本身必须出现对应特征，不能只在作品其他句中出现。"
+    },
+    {
+      "id": "pattern_instrument",
+      "label": "乐器",
+      "kind": "pattern",
+      "value": "instrument",
+      "group": "文本与意象",
+      "description": "正文中明确出现乐器名称或演奏行为，如琵琶、箜篌、笛、箫、琴、瑟、笙、鼓、钟、磬、管弦等。泛称“歌”“声”但无法确认乐器的不计入。答题时输入的完整诗句或完整半句本身必须出现对应词语。"
+    },
+    {
+      "id": "pattern_festival",
+      "label": "节日",
+      "kind": "pattern",
+      "value": "festival",
+      "group": "节日与时令",
+      "description": "正文明确写到传统节日或节令活动，如元宵、寒食、清明、端午、七夕、中秋、重阳、冬至、除夕等。仅出现月份或普通季节词不算。答题时完整诗句或半句本身必须出现节日标志。"
+    },
+    {
+      "id": "pattern_myth",
+      "label": "神话",
+      "kind": "pattern",
+      "value": "myth",
+      "group": "典故与文化",
+      "description": "正文出现可明确辨认的中国神话人物、神祇或神话地名，如嫦娥、精卫、夸父、女娲、羲和、河伯、洛神、王母、瑶池、蓬莱等。一般“仙山”“三山”“云雾”或宗教语汇不自动算神话。答题时完整诗句或半句必须出现对应名称。"
+    },
+    {
+      "id": "pattern_night",
+      "label": "夜晚",
+      "kind": "pattern",
+      "value": "night",
+      "group": "时间与场景",
+      "description": "正文出现明确的夜间时间或夜间活动词，如夜半、夜阑、夜深、子夜、三更、五更、今宵、清宵、夜泊、夜宿等。单有“月”字或“秋”字不自动算夜晚。答题时完整诗句或半句本身必须出现夜间标志。"
+    },
+    {
+      "id": "pattern_spring_festival",
+      "label": "春节",
+      "kind": "pattern",
+      "value": "spring_festival",
+      "group": "节日与时令",
+      "description": "正文明确涉及农历新年、岁首或春节习俗，如元日、除夕、守岁、新正、岁朝、桃符、爆竹、屠苏、椒酒等。普通春景、立春、元宵灯景不自动算春节。答题时完整诗句或半句本身必须出现对应标志。"
+    }
+  ],
+  "sources": [
+    {
+      "name": "chinese-poetry/chinese-poetry 数据项目",
+      "url": "https://github.com/chinese-poetry/chinese-poetry",
+      "license": "MIT",
+      "note": "云端补充作品由全唐诗、全宋诗、宋词、元曲分卷数据中按结构完整性筛选；上游 README 提醒原始采集数据仍可能有错讹，未宣称逐字校勘。"
+    },
+    {
+      "name": "OpenCC",
+      "url": "https://github.com/BYVoid/OpenCC",
+      "license": "Apache-2.0",
+      "note": "用于繁体诗文字符级简繁转换；语境相关异体字仍可能需要人工核对。"
+    },
+    {
+      "name": "snowtraces/poetry-source 数据项目",
+      "url": "https://github.com/snowtraces/poetry-source",
+      "license": "逐项核查",
+      "note": "本轮新增的唐诗、宋诗从其分卷数据中按结构完整性、五/七言句式、重复题名作者、重复正文和占位符筛查。该项目 README 明确提示不同作品来源与使用条件可能不同；代码仓库许可不代表所有原始数据统一采用相同许可。"
+    }
+  ],
+  "max_answerable_poems": 50
+}
